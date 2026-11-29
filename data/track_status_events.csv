@@ -1,0 +1,2019 @@
+RaceId,Year,Circuit,Time_sec,Status,Message,DuringRace
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,890.789,1,AllClear,False
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,2074.281,2,Yellow,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,2078.53,4,SCDeployed,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,2628.619,1,AllClear,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,2871.675,2,Yellow,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,2884.656,6,VSCDeployed,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,3081.87,7,VSCEnding,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,3094.104,1,AllClear,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,7264.848,2,Yellow,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,7294.561,1,AllClear,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,7296.124,2,Yellow,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,7380.479,1,AllClear,True
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,8097.626,2,Yellow,False
+2018_abu_dhabi_grand_prix,2018,Yas Marina Circuit,8113.561,1,AllClear,False
+2018_austrian_grand_prix,2018,Spielberg,530.939,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,539.637,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,1211.925,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,1224.836,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,1229.649,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,1258.721,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,1373.051,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,1403.891,6,VSCDeployed,True
+2018_austrian_grand_prix,2018,Spielberg,1517.153,7,VSCEnding,True
+2018_austrian_grand_prix,2018,Spielberg,1527.155,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4144.645,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4236.446,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4250.645,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4252.201,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4253.447,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4274.29,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4319.724,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4371.103,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4766.932,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4770.706,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,4822.35,2,Yellow,True
+2018_austrian_grand_prix,2018,Spielberg,4873.115,1,AllClear,True
+2018_austrian_grand_prix,2018,Spielberg,5396.639,2,Yellow,False
+2018_austrian_grand_prix,2018,Spielberg,5414.55,1,AllClear,False
+2018_azerbaijan_grand_prix,2018,Baku,488.035,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,511.311,4,SCDeployed,True
+2018_azerbaijan_grand_prix,2018,Baku,1255.542,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,1785.887,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,1797.038,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,1916.943,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,1931.113,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,2304.721,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,2360.846,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,2361.089,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,2364.03,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,2673.894,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,2686.392,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,2925.019,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,2936.143,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,4988.659,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,5030.402,4,SCDeployed,True
+2018_azerbaijan_grand_prix,2018,Baku,6243.406,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,6390.618,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,6394.249,1,AllClear,True
+2018_azerbaijan_grand_prix,2018,Baku,6404.106,2,Yellow,True
+2018_azerbaijan_grand_prix,2018,Baku,6479.907,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,488.643,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,494.695,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,506.014,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,531.074,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,597.697,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,624.916,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,632.28,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,641.473,6,VSCDeployed,True
+2018_bahrain_grand_prix,2018,Sakhir,858.149,7,VSCEnding,True
+2018_bahrain_grand_prix,2018,Sakhir,868.726,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,972.118,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,1012.56,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,1014.296,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,1023.081,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,1489.514,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,1507.399,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,3086.333,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,3097.393,1,AllClear,True
+2018_bahrain_grand_prix,2018,Sakhir,4350.099,2,Yellow,True
+2018_bahrain_grand_prix,2018,Sakhir,4363.186,1,AllClear,True
+2018_belgian_grand_prix,2018,Spa-Francorchamps,0.0,1,AllClear,False
+2018_belgian_grand_prix,2018,Spa-Francorchamps,888.834,2,Yellow,False
+2018_belgian_grand_prix,2018,Spa-Francorchamps,890.817,1,AllClear,False
+2018_belgian_grand_prix,2018,Spa-Francorchamps,1124.585,2,Yellow,True
+2018_belgian_grand_prix,2018,Spa-Francorchamps,1153.527,4,SCDeployed,True
+2018_belgian_grand_prix,2018,Spa-Francorchamps,1774.49,1,AllClear,True
+2018_belgian_grand_prix,2018,Spa-Francorchamps,6138.72,2,Yellow,True
+2018_belgian_grand_prix,2018,Spa-Francorchamps,6313.546,1,AllClear,False
+2018_brazilian_grand_prix,2018,Interlagos,626.889,1,AllClear,False
+2018_brazilian_grand_prix,2018,Interlagos,3524.871,2,Yellow,True
+2018_brazilian_grand_prix,2018,Interlagos,3526.189,1,AllClear,True
+2018_brazilian_grand_prix,2018,Interlagos,3530.036,2,Yellow,True
+2018_brazilian_grand_prix,2018,Interlagos,3535.932,1,AllClear,True
+2018_brazilian_grand_prix,2018,Interlagos,5218.826,2,Yellow,True
+2018_brazilian_grand_prix,2018,Interlagos,5231.053,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,450.107,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,467.894,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,491.625,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,533.427,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,595.014,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,615.054,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,680.502,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,690.829,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,2201.432,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,2211.567,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,2245.655,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,2357.571,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,3439.348,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,3483.901,4,SCDeployed,True
+2018_british_grand_prix,2018,Silverstone,4133.708,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,4208.354,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,4238.959,4,SCDeployed,True
+2018_british_grand_prix,2018,Silverstone,4661.064,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,5138.313,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,5144.361,1,AllClear,True
+2018_british_grand_prix,2018,Silverstone,5231.253,2,Yellow,True
+2018_british_grand_prix,2018,Silverstone,5255.928,1,AllClear,True
+2018_canadian_grand_prix,2018,Montreal,449.041,2,Yellow,True
+2018_canadian_grand_prix,2018,Montreal,462.541,4,SCDeployed,True
+2018_canadian_grand_prix,2018,Montreal,875.528,1,AllClear,True
+2018_canadian_grand_prix,2018,Montreal,5943.793,2,Yellow,False
+2018_canadian_grand_prix,2018,Montreal,5947.326,1,AllClear,False
+2018_canadian_grand_prix,2018,Montreal,5949.347,2,Yellow,False
+2018_canadian_grand_prix,2018,Montreal,5958.24,1,AllClear,False
+2018_canadian_grand_prix,2018,Montreal,5971.886,2,Yellow,False
+2018_canadian_grand_prix,2018,Montreal,5975.425,1,AllClear,False
+2018_chinese_grand_prix,2018,Shanghai,3408.669,2,Yellow,True
+2018_chinese_grand_prix,2018,Shanghai,3415.543,1,AllClear,True
+2018_chinese_grand_prix,2018,Shanghai,3416.675,2,Yellow,True
+2018_chinese_grand_prix,2018,Shanghai,3421.66,1,AllClear,True
+2018_chinese_grand_prix,2018,Shanghai,3531.111,4,SCDeployed,True
+2018_chinese_grand_prix,2018,Shanghai,4139.294,1,AllClear,True
+2018_chinese_grand_prix,2018,Shanghai,4927.472,2,Yellow,True
+2018_chinese_grand_prix,2018,Shanghai,4935.1,1,AllClear,True
+2018_french_grand_prix,2018,Paul Ricard,461.29,2,Yellow,True
+2018_french_grand_prix,2018,Paul Ricard,466.439,1,AllClear,True
+2018_french_grand_prix,2018,Paul Ricard,474.649,2,Yellow,True
+2018_french_grand_prix,2018,Paul Ricard,493.781,4,SCDeployed,True
+2018_french_grand_prix,2018,Paul Ricard,1168.652,1,AllClear,True
+2018_french_grand_prix,2018,Paul Ricard,1207.542,2,Yellow,True
+2018_french_grand_prix,2018,Paul Ricard,1214.784,1,AllClear,True
+2018_french_grand_prix,2018,Paul Ricard,5542.447,2,Yellow,True
+2018_french_grand_prix,2018,Paul Ricard,5628.044,6,VSCDeployed,True
+2018_french_grand_prix,2018,Paul Ricard,5771.85,7,VSCEnding,True
+2018_french_grand_prix,2018,Paul Ricard,5784.477,1,AllClear,True
+2018_french_grand_prix,2018,Paul Ricard,5786.822,2,Yellow,True
+2018_french_grand_prix,2018,Paul Ricard,6117.006,1,AllClear,False
+2018_german_grand_prix,2018,Hockenheim,2643.011,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,2727.208,1,AllClear,True
+2018_german_grand_prix,2018,Hockenheim,4179.076,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,4191.155,1,AllClear,True
+2018_german_grand_prix,2018,Hockenheim,4279.205,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,4280.843,1,AllClear,True
+2018_german_grand_prix,2018,Hockenheim,4425.667,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,4436.558,1,AllClear,True
+2018_german_grand_prix,2018,Hockenheim,4490.284,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,4505.199,1,AllClear,True
+2018_german_grand_prix,2018,Hockenheim,4527.833,2,Yellow,True
+2018_german_grand_prix,2018,Hockenheim,4543.951,4,SCDeployed,True
+2018_german_grand_prix,2018,Hockenheim,5195.45,1,AllClear,True
+2018_hungarian_grand_prix,2018,Hungaroring,904.279,2,Yellow,True
+2018_hungarian_grand_prix,2018,Hungaroring,914.559,6,VSCDeployed,True
+2018_hungarian_grand_prix,2018,Hungaroring,962.173,7,VSCEnding,True
+2018_hungarian_grand_prix,2018,Hungaroring,976.333,1,AllClear,True
+2018_hungarian_grand_prix,2018,Hungaroring,4648.04,2,Yellow,True
+2018_hungarian_grand_prix,2018,Hungaroring,4655.69,6,VSCDeployed,True
+2018_hungarian_grand_prix,2018,Hungaroring,4727.016,7,VSCEnding,True
+2018_hungarian_grand_prix,2018,Hungaroring,4741.5,1,AllClear,True
+2018_italian_grand_prix,2018,Monza,0.0,1,AllClear,False
+2018_italian_grand_prix,2018,Monza,1135.262,2,Yellow,True
+2018_italian_grand_prix,2018,Monza,1177.098,6,VSCDeployed,True
+2018_italian_grand_prix,2018,Monza,1249.389,7,VSCEnding,True
+2018_italian_grand_prix,2018,Monza,1357.098,4,SCDeployed,True
+2018_italian_grand_prix,2018,Monza,1480.762,1,AllClear,True
+2018_italian_grand_prix,2018,Monza,3264.938,2,Yellow,True
+2018_italian_grand_prix,2018,Monza,3409.323,1,AllClear,True
+2018_japanese_grand_prix,2018,Suzuka,438.242,1,AllClear,False
+2018_japanese_grand_prix,2018,Suzuka,1420.758,4,SCDeployed,True
+2018_japanese_grand_prix,2018,Suzuka,1960.378,1,AllClear,True
+2018_japanese_grand_prix,2018,Suzuka,2040.28,2,Yellow,True
+2018_japanese_grand_prix,2018,Suzuka,2057.552,1,AllClear,True
+2018_japanese_grand_prix,2018,Suzuka,5077.502,2,Yellow,True
+2018_japanese_grand_prix,2018,Suzuka,5084.109,1,AllClear,True
+2018_japanese_grand_prix,2018,Suzuka,5116.445,2,Yellow,True
+2018_japanese_grand_prix,2018,Suzuka,5167.512,6,VSCDeployed,True
+2018_japanese_grand_prix,2018,Suzuka,5228.858,7,VSCEnding,True
+2018_japanese_grand_prix,2018,Suzuka,5239.093,1,AllClear,True
+2018_mexican_grand_prix,2018,Mexico City,320.88,1,AllClear,False
+2018_mexican_grand_prix,2018,Mexico City,2310.932,2,Yellow,True
+2018_mexican_grand_prix,2018,Mexico City,2328.936,1,AllClear,True
+2018_mexican_grand_prix,2018,Mexico City,2333.651,2,Yellow,True
+2018_mexican_grand_prix,2018,Mexico City,2338.567,6,VSCDeployed,True
+2018_mexican_grand_prix,2018,Mexico City,2395.469,7,VSCEnding,True
+2018_mexican_grand_prix,2018,Mexico City,2406.874,1,AllClear,True
+2018_mexican_grand_prix,2018,Mexico City,4455.429,2,Yellow,True
+2018_mexican_grand_prix,2018,Mexico City,4481.48,6,VSCDeployed,True
+2018_mexican_grand_prix,2018,Mexico City,4657.957,7,VSCEnding,True
+2018_mexican_grand_prix,2018,Mexico City,4670.261,1,AllClear,True
+2018_mexican_grand_prix,2018,Mexico City,7078.372,2,Yellow,True
+2018_mexican_grand_prix,2018,Mexico City,7093.123,6,VSCDeployed,True
+2018_mexican_grand_prix,2018,Mexico City,7243.03,7,VSCEnding,True
+2018_mexican_grand_prix,2018,Mexico City,7257.466,1,AllClear,True
+2018_monaco_grand_prix,2018,Monte Carlo,446.615,2,Yellow,True
+2018_monaco_grand_prix,2018,Monte Carlo,503.728,1,AllClear,True
+2018_monaco_grand_prix,2018,Monte Carlo,1423.859,2,Yellow,True
+2018_monaco_grand_prix,2018,Monte Carlo,1432.39,1,AllClear,True
+2018_monaco_grand_prix,2018,Monte Carlo,4563.406,2,Yellow,True
+2018_monaco_grand_prix,2018,Monte Carlo,4628.918,1,AllClear,True
+2018_monaco_grand_prix,2018,Monte Carlo,6035.41,2,Yellow,True
+2018_monaco_grand_prix,2018,Monte Carlo,6079.432,6,VSCDeployed,True
+2018_monaco_grand_prix,2018,Monte Carlo,6202.924,7,VSCEnding,True
+2018_monaco_grand_prix,2018,Monte Carlo,6214.712,1,AllClear,True
+2018_russian_grand_prix,2018,Sochi,0.0,1,AllClear,False
+2018_russian_grand_prix,2018,Sochi,1152.622,2,Yellow,True
+2018_russian_grand_prix,2018,Sochi,1170.434,1,AllClear,True
+2018_russian_grand_prix,2018,Sochi,1187.345,2,Yellow,True
+2018_russian_grand_prix,2018,Sochi,1205.237,1,AllClear,True
+2018_russian_grand_prix,2018,Sochi,1474.322,2,Yellow,True
+2018_russian_grand_prix,2018,Sochi,1484.044,1,AllClear,True
+2018_russian_grand_prix,2018,Sochi,1486.876,2,Yellow,True
+2018_russian_grand_prix,2018,Sochi,1488.184,1,AllClear,True
+2018_singapore_grand_prix,2018,Singapore,470.402,1,AllClear,False
+2018_singapore_grand_prix,2018,Singapore,1138.28,2,Yellow,True
+2018_singapore_grand_prix,2018,Singapore,1149.767,4,SCDeployed,True
+2018_singapore_grand_prix,2018,Singapore,1737.272,1,AllClear,True
+2018_spanish_grand_prix,2018,Catalunya,458.778,2,Yellow,True
+2018_spanish_grand_prix,2018,Catalunya,465.735,4,SCDeployed,True
+2018_spanish_grand_prix,2018,Catalunya,1201.446,1,AllClear,True
+2018_spanish_grand_prix,2018,Catalunya,3991.369,2,Yellow,True
+2018_spanish_grand_prix,2018,Catalunya,4026.365,6,VSCDeployed,True
+2018_spanish_grand_prix,2018,Catalunya,4226.389,7,VSCEnding,True
+2018_spanish_grand_prix,2018,Catalunya,4240.273,1,AllClear,True
+2018_spanish_grand_prix,2018,Catalunya,4245.365,2,Yellow,True
+2018_spanish_grand_prix,2018,Catalunya,4253.057,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,435.932,1,AllClear,False
+2018_united_states_grand_prix,2018,Austin,2053.429,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,2071.993,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,2088.262,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,2104.962,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,2286.453,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,2296.838,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,2889.923,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,2890.804,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,2891.032,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,2905.059,1,AllClear,True
+2018_united_states_grand_prix,2018,Austin,2916.446,2,Yellow,True
+2018_united_states_grand_prix,2018,Austin,3023.873,6,VSCDeployed,True
+2018_united_states_grand_prix,2018,Austin,3187.612,7,VSCEnding,True
+2018_united_states_grand_prix,2018,Austin,3202.469,1,AllClear,True
+2019_abu_dhabi_grand_prix,2019,Yas Marina Circuit,0.0,1,AllClear,False
+2019_abu_dhabi_grand_prix,2019,Yas Marina Circuit,2024.715,2,Yellow,True
+2019_abu_dhabi_grand_prix,2019,Yas Marina Circuit,2090.953,1,AllClear,True
+2019_australian_grand_prix,2019,Melbourne,0.0,1,AllClear,False
+2019_australian_grand_prix,2019,Melbourne,2047.225,2,Yellow,True
+2019_australian_grand_prix,2019,Melbourne,2090.255,1,AllClear,True
+2019_australian_grand_prix,2019,Melbourne,4755.47,2,Yellow,True
+2019_australian_grand_prix,2019,Melbourne,4764.296,1,AllClear,True
+2019_austrian_grand_prix,2019,Spielberg,229.534,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,0.0,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,82.039,2,Yellow,False
+2019_azerbaijan_grand_prix,2019,Baku,86.109,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,90.027,2,Yellow,False
+2019_azerbaijan_grand_prix,2019,Baku,176.309,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,499.127,2,Yellow,False
+2019_azerbaijan_grand_prix,2019,Baku,522.22,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,540.023,2,Yellow,False
+2019_azerbaijan_grand_prix,2019,Baku,543.208,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,1740.646,2,Yellow,False
+2019_azerbaijan_grand_prix,2019,Baku,1750.24,1,AllClear,False
+2019_azerbaijan_grand_prix,2019,Baku,5357.788,2,Yellow,True
+2019_azerbaijan_grand_prix,2019,Baku,5406.538,1,AllClear,True
+2019_azerbaijan_grand_prix,2019,Baku,5534.82,2,Yellow,True
+2019_azerbaijan_grand_prix,2019,Baku,5544.573,1,AllClear,True
+2019_azerbaijan_grand_prix,2019,Baku,6204.755,2,Yellow,True
+2019_azerbaijan_grand_prix,2019,Baku,6224.117,6,VSCDeployed,True
+2019_azerbaijan_grand_prix,2019,Baku,6415.319,7,VSCEnding,True
+2019_azerbaijan_grand_prix,2019,Baku,6429.895,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,695.413,1,AllClear,False
+2019_bahrain_grand_prix,2019,Sakhir,695.413,2,Yellow,False
+2019_bahrain_grand_prix,2019,Sakhir,695.413,1,AllClear,False
+2019_bahrain_grand_prix,2019,Sakhir,2053.604,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2055.208,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2061.3,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2063.498,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2081.968,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2087.654,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2097.343,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2115.885,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2160.703,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2164.956,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2342.3,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2357.245,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,2549.779,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,2557.415,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,3179.771,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,3189.611,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,5667.384,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,5677.647,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,5926.084,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,5934.802,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,6170.19,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,6178.341,1,AllClear,True
+2019_bahrain_grand_prix,2019,Sakhir,7247.445,2,Yellow,True
+2019_bahrain_grand_prix,2019,Sakhir,7335.423,4,SCDeployed,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,0.0,1,AllClear,False
+2019_belgian_grand_prix,2019,Spa-Francorchamps,73.199,2,Yellow,False
+2019_belgian_grand_prix,2019,Spa-Francorchamps,120.652,1,AllClear,False
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2017.55,2,Yellow,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2018.896,1,AllClear,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2020.221,2,Yellow,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2027.489,1,AllClear,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2029.537,2,Yellow,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2062.787,4,SCDeployed,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,2670.275,1,AllClear,True
+2019_belgian_grand_prix,2019,Spa-Francorchamps,6975.637,2,Yellow,True
+2019_brazilian_grand_prix,2019,Interlagos,0.0,1,AllClear,False
+2019_brazilian_grand_prix,2019,Interlagos,2543.641,2,Yellow,True
+2019_brazilian_grand_prix,2019,Interlagos,2550.955,1,AllClear,True
+2019_brazilian_grand_prix,2019,Interlagos,5825.268,2,Yellow,True
+2019_brazilian_grand_prix,2019,Interlagos,5923.182,4,SCDeployed,True
+2019_brazilian_grand_prix,2019,Interlagos,6537.038,1,AllClear,True
+2019_brazilian_grand_prix,2019,Interlagos,7038.072,4,SCDeployed,True
+2019_brazilian_grand_prix,2019,Interlagos,7393.891,1,AllClear,True
+2019_brazilian_grand_prix,2019,Interlagos,7483.624,2,Yellow,True
+2019_brazilian_grand_prix,2019,Interlagos,7491.254,1,AllClear,True
+2019_british_grand_prix,2019,Silverstone,719.774,1,AllClear,False
+2019_british_grand_prix,2019,Silverstone,3765.401,2,Yellow,True
+2019_british_grand_prix,2019,Silverstone,3795.462,4,SCDeployed,True
+2019_british_grand_prix,2019,Silverstone,4265.894,1,AllClear,True
+2019_british_grand_prix,2019,Silverstone,4542.668,2,Yellow,True
+2019_british_grand_prix,2019,Silverstone,4567.893,1,AllClear,True
+2019_british_grand_prix,2019,Silverstone,5530.021,2,Yellow,True
+2019_british_grand_prix,2019,Silverstone,5545.277,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,0.0,1,AllClear,False
+2019_canadian_grand_prix,2019,Montreal,1998.614,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,2002.966,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,2005.699,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,2026.005,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,2041.29,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,2072.859,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,2652.84,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,2841.107,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,2935.236,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,3005.274,1,AllClear,True
+2019_canadian_grand_prix,2019,Montreal,4297.549,2,Yellow,True
+2019_canadian_grand_prix,2019,Montreal,4375.045,1,AllClear,True
+2019_chinese_grand_prix,2019,Shanghai,132.673,1,AllClear,False
+2019_chinese_grand_prix,2019,Shanghai,2056.094,2,Yellow,True
+2019_chinese_grand_prix,2019,Shanghai,2061.312,1,AllClear,True
+2019_chinese_grand_prix,2019,Shanghai,2092.298,6,VSCDeployed,True
+2019_chinese_grand_prix,2019,Shanghai,2143.635,7,VSCEnding,True
+2019_chinese_grand_prix,2019,Shanghai,2155.89,1,AllClear,True
+2019_french_grand_prix,2019,Paul Ricard,478.968,1,AllClear,False
+2019_french_grand_prix,2019,Paul Ricard,4130.612,2,Yellow,True
+2019_french_grand_prix,2019,Paul Ricard,4140.562,1,AllClear,True
+2019_french_grand_prix,2019,Paul Ricard,5406.581,2,Yellow,True
+2019_french_grand_prix,2019,Paul Ricard,5413.252,1,AllClear,True
+2019_french_grand_prix,2019,Paul Ricard,6675.945,2,Yellow,True
+2019_french_grand_prix,2019,Paul Ricard,6684.673,1,AllClear,True
+2019_french_grand_prix,2019,Paul Ricard,6761.127,2,Yellow,True
+2019_french_grand_prix,2019,Paul Ricard,6772.485,6,VSCDeployed,True
+2019_french_grand_prix,2019,Paul Ricard,6790.512,7,VSCEnding,True
+2019_french_grand_prix,2019,Paul Ricard,6805.27,1,AllClear,True
+2019_french_grand_prix,2019,Paul Ricard,7124.418,2,Yellow,True
+2019_french_grand_prix,2019,Paul Ricard,7127.914,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,708.958,1,AllClear,False
+2019_german_grand_prix,2019,Hockenheim,2600.33,4,SCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,2855.862,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,3790.874,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,3828.061,6,VSCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,3898.741,7,VSCEnding,True
+2019_german_grand_prix,2019,Hockenheim,3912.678,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,4192.092,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,4211.625,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,4910.839,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,4931.593,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,4962.174,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,4997.328,6,VSCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,5086.236,7,VSCEnding,True
+2019_german_grand_prix,2019,Hockenheim,5098.288,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,5122.906,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,5146.417,4,SCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,5795.078,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,6436.087,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,6471.607,4,SCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,7024.937,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,7645.277,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,7651.942,1,AllClear,True
+2019_german_grand_prix,2019,Hockenheim,7945.379,2,Yellow,True
+2019_german_grand_prix,2019,Hockenheim,7964.264,4,SCDeployed,True
+2019_german_grand_prix,2019,Hockenheim,8278.448,1,AllClear,True
+2019_hungarian_grand_prix,2019,Hungaroring,385.173,1,AllClear,False
+2019_hungarian_grand_prix,2019,Hungaroring,2080.576,2,Yellow,True
+2019_hungarian_grand_prix,2019,Hungaroring,2085.606,1,AllClear,True
+2019_italian_grand_prix,2019,Monza,486.272,1,AllClear,False
+2019_italian_grand_prix,2019,Monza,2017.039,2,Yellow,True
+2019_italian_grand_prix,2019,Monza,2020.003,1,AllClear,True
+2019_italian_grand_prix,2019,Monza,2225.594,2,Yellow,True
+2019_italian_grand_prix,2019,Monza,2229.759,1,AllClear,True
+2019_italian_grand_prix,2019,Monza,2494.8,2,Yellow,True
+2019_italian_grand_prix,2019,Monza,2515.548,1,AllClear,True
+2019_italian_grand_prix,2019,Monza,4377.265,2,Yellow,True
+2019_italian_grand_prix,2019,Monza,4407.092,6,VSCDeployed,True
+2019_italian_grand_prix,2019,Monza,4448.119,7,VSCEnding,True
+2019_italian_grand_prix,2019,Monza,4460.568,1,AllClear,True
+2019_italian_grand_prix,2019,Monza,4577.115,2,Yellow,True
+2019_italian_grand_prix,2019,Monza,4590.375,6,VSCDeployed,True
+2019_italian_grand_prix,2019,Monza,4654.771,7,VSCEnding,True
+2019_italian_grand_prix,2019,Monza,4669.029,1,AllClear,True
+2019_japanese_grand_prix,2019,Suzuka,600.843,1,AllClear,False
+2019_japanese_grand_prix,2019,Suzuka,2321.877,2,Yellow,True
+2019_japanese_grand_prix,2019,Suzuka,2333.609,1,AllClear,True
+2019_japanese_grand_prix,2019,Suzuka,6961.099,2,Yellow,True
+2019_japanese_grand_prix,2019,Suzuka,7264.937,1,AllClear,False
+2019_mexican_grand_prix,2019,Mexico City,0.0,1,AllClear,False
+2019_mexican_grand_prix,2019,Mexico City,2053.665,6,VSCDeployed,True
+2019_mexican_grand_prix,2019,Mexico City,2185.134,7,VSCEnding,True
+2019_mexican_grand_prix,2019,Mexico City,2204.204,1,AllClear,True
+2019_mexican_grand_prix,2019,Mexico City,2412.845,2,Yellow,True
+2019_mexican_grand_prix,2019,Mexico City,2429.452,1,AllClear,True
+2019_mexican_grand_prix,2019,Mexico City,7807.154,2,Yellow,True
+2019_mexican_grand_prix,2019,Mexico City,7811.735,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,282.136,1,AllClear,False
+2019_monaco_grand_prix,2019,Monte Carlo,1497.65,2,Yellow,False
+2019_monaco_grand_prix,2019,Monte Carlo,1503.853,1,AllClear,False
+2019_monaco_grand_prix,2019,Monte Carlo,1509.482,2,Yellow,False
+2019_monaco_grand_prix,2019,Monte Carlo,1518.636,1,AllClear,False
+2019_monaco_grand_prix,2019,Monte Carlo,1531.865,2,Yellow,False
+2019_monaco_grand_prix,2019,Monte Carlo,1538.079,1,AllClear,False
+2019_monaco_grand_prix,2019,Monte Carlo,1542.701,2,Yellow,False
+2019_monaco_grand_prix,2019,Monte Carlo,1557.176,1,AllClear,False
+2019_monaco_grand_prix,2019,Monte Carlo,2001.929,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2005.453,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,2425.914,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2429.162,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,2608.466,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2612.405,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,2654.388,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2657.198,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,2663.408,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2667.879,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,2735.018,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,2769.007,4,SCDeployed,True
+2019_monaco_grand_prix,2019,Monte Carlo,3189.865,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,3265.649,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,3267.067,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,3282.013,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,3306.708,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,5274.458,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,5277.613,1,AllClear,True
+2019_monaco_grand_prix,2019,Monte Carlo,8197.066,2,Yellow,True
+2019_monaco_grand_prix,2019,Monte Carlo,8298.957,1,AllClear,False
+2019_russian_grand_prix,2019,Sochi,0.0,1,AllClear,False
+2019_russian_grand_prix,2019,Sochi,2044.751,2,Yellow,True
+2019_russian_grand_prix,2019,Sochi,2061.605,4,SCDeployed,True
+2019_russian_grand_prix,2019,Sochi,2444.764,1,AllClear,True
+2019_russian_grand_prix,2019,Sochi,4848.652,2,Yellow,True
+2019_russian_grand_prix,2019,Sochi,4880.03,6,VSCDeployed,True
+2019_russian_grand_prix,2019,Sochi,5009.896,7,VSCEnding,True
+2019_russian_grand_prix,2019,Sochi,5019.99,1,AllClear,True
+2019_russian_grand_prix,2019,Sochi,5033.196,2,Yellow,True
+2019_russian_grand_prix,2019,Sochi,5069.364,4,SCDeployed,True
+2019_russian_grand_prix,2019,Sochi,5578.607,1,AllClear,True
+2019_singapore_grand_prix,2019,Singapore,505.229,1,AllClear,False
+2019_singapore_grand_prix,2019,Singapore,5838.32,2,Yellow,True
+2019_singapore_grand_prix,2019,Singapore,5921.623,4,SCDeployed,True
+2019_singapore_grand_prix,2019,Singapore,6616.051,1,AllClear,True
+2019_singapore_grand_prix,2019,Singapore,6960.932,2,Yellow,True
+2019_singapore_grand_prix,2019,Singapore,7008.216,4,SCDeployed,True
+2019_singapore_grand_prix,2019,Singapore,7561.324,1,AllClear,True
+2019_singapore_grand_prix,2019,Singapore,7811.514,2,Yellow,True
+2019_singapore_grand_prix,2019,Singapore,7812.138,1,AllClear,True
+2019_singapore_grand_prix,2019,Singapore,7813.449,2,Yellow,True
+2019_singapore_grand_prix,2019,Singapore,7861.543,4,SCDeployed,True
+2019_singapore_grand_prix,2019,Singapore,8070.971,1,AllClear,True
+2019_spanish_grand_prix,2019,Catalunya,716.307,1,AllClear,False
+2019_spanish_grand_prix,2019,Catalunya,1289.417,2,Yellow,False
+2019_spanish_grand_prix,2019,Catalunya,1294.798,1,AllClear,False
+2019_spanish_grand_prix,2019,Catalunya,2024.426,2,Yellow,True
+2019_spanish_grand_prix,2019,Catalunya,2032.697,1,AllClear,True
+2019_spanish_grand_prix,2019,Catalunya,5742.72,2,Yellow,True
+2019_spanish_grand_prix,2019,Catalunya,5768.106,4,SCDeployed,True
+2019_spanish_grand_prix,2019,Catalunya,6614.665,1,AllClear,True
+2019_united_states_grand_prix,2019,Austin,0.0,1,AllClear,False
+2019_united_states_grand_prix,2019,Austin,2799.218,2,Yellow,True
+2019_united_states_grand_prix,2019,Austin,2863.187,1,AllClear,True
+2019_united_states_grand_prix,2019,Austin,7465.783,2,Yellow,True
+2020_70th_anniversary_grand_prix,2020,Silverstone,0.0,1,AllClear,False
+2020_70th_anniversary_grand_prix,2020,Silverstone,2011.095,2,Yellow,True
+2020_70th_anniversary_grand_prix,2020,Silverstone,2019.012,1,AllClear,True
+2020_70th_anniversary_grand_prix,2020,Silverstone,4840.834,2,Yellow,True
+2020_70th_anniversary_grand_prix,2020,Silverstone,4849.323,1,AllClear,True
+2020_abu_dhabi_grand_prix,2020,Yas Marina Circuit,520.721,1,AllClear,False
+2020_abu_dhabi_grand_prix,2020,Yas Marina Circuit,2959.126,2,Yellow,True
+2020_abu_dhabi_grand_prix,2020,Yas Marina Circuit,2975.215,6,VSCDeployed,True
+2020_abu_dhabi_grand_prix,2020,Yas Marina Circuit,3155.245,4,SCDeployed,True
+2020_abu_dhabi_grand_prix,2020,Yas Marina Circuit,3525.423,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,476.42,1,AllClear,False
+2020_austrian_grand_prix,2020,Spielberg,3381.333,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,3390.327,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,3712.836,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,3751.497,4,SCDeployed,True
+2020_austrian_grand_prix,2020,Spielberg,4247.603,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,4280.892,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,4288.62,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,5664.52,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,5678.932,4,SCDeployed,True
+2020_austrian_grand_prix,2020,Spielberg,6024.625,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,6034.511,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,6055.235,4,SCDeployed,True
+2020_austrian_grand_prix,2020,Spielberg,6662.467,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,7234.428,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,7304.898,1,AllClear,True
+2020_austrian_grand_prix,2020,Spielberg,7318.819,2,Yellow,True
+2020_austrian_grand_prix,2020,Spielberg,7332.139,1,AllClear,True
+2020_bahrain_grand_prix,2020,Sakhir,0.0,2,Yellow,False
+2020_bahrain_grand_prix,2020,Sakhir,25.693,1,AllClear,False
+2020_bahrain_grand_prix,2020,Sakhir,2047.56,5,Red,True
+2020_bahrain_grand_prix,2020,Sakhir,6600.706,1,AllClear,True
+2020_bahrain_grand_prix,2020,Sakhir,7212.487,2,Yellow,True
+2020_bahrain_grand_prix,2020,Sakhir,7218.673,4,SCDeployed,True
+2020_bahrain_grand_prix,2020,Sakhir,7993.766,1,AllClear,True
+2020_bahrain_grand_prix,2020,Sakhir,8475.688,2,Yellow,True
+2020_bahrain_grand_prix,2020,Sakhir,8484.246,1,AllClear,True
+2020_bahrain_grand_prix,2020,Sakhir,12389.779,2,Yellow,True
+2020_bahrain_grand_prix,2020,Sakhir,12394.944,4,SCDeployed,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,879.519,1,AllClear,False
+2020_belgian_grand_prix,2020,Spa-Francorchamps,879.519,2,Yellow,False
+2020_belgian_grand_prix,2020,Spa-Francorchamps,879.519,1,AllClear,False
+2020_belgian_grand_prix,2020,Spa-Francorchamps,3128.373,2,Yellow,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,3139.307,4,SCDeployed,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,3801.213,1,AllClear,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,7107.186,2,Yellow,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,7130.626,1,AllClear,True
+2020_belgian_grand_prix,2020,Spa-Francorchamps,7238.487,2,Yellow,False
+2020_british_grand_prix,2020,Silverstone,524.159,1,AllClear,False
+2020_british_grand_prix,2020,Silverstone,2107.23,2,Yellow,True
+2020_british_grand_prix,2020,Silverstone,2121.022,4,SCDeployed,True
+2020_british_grand_prix,2020,Silverstone,2656.115,1,AllClear,True
+2020_british_grand_prix,2020,Silverstone,3297.839,2,Yellow,True
+2020_british_grand_prix,2020,Silverstone,3305.878,4,SCDeployed,True
+2020_british_grand_prix,2020,Silverstone,4195.304,1,AllClear,True
+2020_british_grand_prix,2020,Silverstone,6866.907,2,Yellow,True
+2020_british_grand_prix,2020,Silverstone,6871.901,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,190.938,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,1190.532,2,Yellow,True
+2020_eifel_grand_prix,2020,Nürburgring,1195.12,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,1208.332,2,Yellow,True
+2020_eifel_grand_prix,2020,Nürburgring,1219.942,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,1447.065,6,VSCDeployed,True
+2020_eifel_grand_prix,2020,Nürburgring,1511.222,7,VSCEnding,True
+2020_eifel_grand_prix,2020,Nürburgring,1523.675,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,1553.043,2,Yellow,True
+2020_eifel_grand_prix,2020,Nürburgring,1785.733,1,AllClear,True
+2020_eifel_grand_prix,2020,Nürburgring,4060.57,2,Yellow,True
+2020_eifel_grand_prix,2020,Nürburgring,4113.328,4,SCDeployed,True
+2020_eifel_grand_prix,2020,Nürburgring,4760.193,1,AllClear,True
+2020_emilia_romagna_grand_prix,2020,Imola,465.636,1,AllClear,False
+2020_emilia_romagna_grand_prix,2020,Imola,2014.595,2,Yellow,True
+2020_emilia_romagna_grand_prix,2020,Imola,2016.095,1,AllClear,True
+2020_emilia_romagna_grand_prix,2020,Imola,2023.625,2,Yellow,True
+2020_emilia_romagna_grand_prix,2020,Imola,2049.986,1,AllClear,True
+2020_emilia_romagna_grand_prix,2020,Imola,4270.759,2,Yellow,True
+2020_emilia_romagna_grand_prix,2020,Imola,4358.062,6,VSCDeployed,True
+2020_emilia_romagna_grand_prix,2020,Imola,4382.099,7,VSCEnding,True
+2020_emilia_romagna_grand_prix,2020,Imola,4395.888,1,AllClear,True
+2020_emilia_romagna_grand_prix,2020,Imola,5997.577,2,Yellow,True
+2020_emilia_romagna_grand_prix,2020,Imola,6035.53,4,SCDeployed,True
+2020_emilia_romagna_grand_prix,2020,Imola,6833.388,1,AllClear,True
+2020_emilia_romagna_grand_prix,2020,Imola,6876.713,2,Yellow,True
+2020_emilia_romagna_grand_prix,2020,Imola,6884.245,1,AllClear,True
+2020_hungarian_grand_prix,2020,Hungaroring,0.0,1,AllClear,False
+2020_hungarian_grand_prix,2020,Hungaroring,437.355,2,Yellow,False
+2020_hungarian_grand_prix,2020,Hungaroring,455.05,1,AllClear,False
+2020_hungarian_grand_prix,2020,Hungaroring,2314.469,2,Yellow,True
+2020_hungarian_grand_prix,2020,Hungaroring,2328.369,1,AllClear,True
+2020_hungarian_grand_prix,2020,Hungaroring,2383.759,2,Yellow,True
+2020_hungarian_grand_prix,2020,Hungaroring,2387.57,1,AllClear,True
+2020_hungarian_grand_prix,2020,Hungaroring,5502.461,2,Yellow,True
+2020_hungarian_grand_prix,2020,Hungaroring,5518.377,1,AllClear,True
+2020_italian_grand_prix,2020,Monza,0.0,1,AllClear,False
+2020_italian_grand_prix,2020,Monza,2683.018,2,Yellow,True
+2020_italian_grand_prix,2020,Monza,2701.84,1,AllClear,True
+2020_italian_grand_prix,2020,Monza,3635.255,2,Yellow,True
+2020_italian_grand_prix,2020,Monza,3695.482,4,SCDeployed,True
+2020_italian_grand_prix,2020,Monza,4123.757,1,AllClear,True
+2020_italian_grand_prix,2020,Monza,4221.987,2,Yellow,True
+2020_italian_grand_prix,2020,Monza,4226.773,4,SCDeployed,True
+2020_italian_grand_prix,2020,Monza,4382.308,5,Red,True
+2020_italian_grand_prix,2020,Monza,5641.075,1,AllClear,True
+2020_portuguese_grand_prix,2020,Algarve International Circuit,592.059,1,AllClear,False
+2020_portuguese_grand_prix,2020,Algarve International Circuit,2016.599,2,Yellow,True
+2020_portuguese_grand_prix,2020,Algarve International Circuit,2024.599,1,AllClear,True
+2020_russian_grand_prix,2020,Sochi,463.184,1,AllClear,False
+2020_russian_grand_prix,2020,Sochi,2046.948,2,Yellow,True
+2020_russian_grand_prix,2020,Sochi,2072.789,4,SCDeployed,True
+2020_russian_grand_prix,2020,Sochi,2833.597,1,AllClear,True
+2020_russian_grand_prix,2020,Sochi,6593.243,6,VSCDeployed,True
+2020_russian_grand_prix,2020,Sochi,6618.948,7,VSCEnding,True
+2020_russian_grand_prix,2020,Sochi,6633.695,1,AllClear,True
+2020_russian_grand_prix,2020,Sochi,7901.425,2,Yellow,False
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,0.0,1,AllClear,False
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,2001.268,2,Yellow,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,2003.916,4,SCDeployed,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,2482.426,1,AllClear,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5290.248,2,Yellow,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5333.834,6,VSCDeployed,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5375.99,7,VSCEnding,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5388.81,1,AllClear,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5696.255,2,Yellow,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5698.235,1,AllClear,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5698.949,2,Yellow,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5701.202,1,AllClear,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5709.968,2,Yellow,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5717.792,6,VSCDeployed,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,5778.69,4,SCDeployed,True
+2020_sakhir_grand_prix,2020,Sakhir Outer Track,6348.95,1,AllClear,True
+2020_spanish_grand_prix,2020,Catalunya,362.707,1,AllClear,False
+2020_spanish_grand_prix,2020,Catalunya,5094.341,2,Yellow,True
+2020_spanish_grand_prix,2020,Catalunya,5139.088,1,AllClear,True
+2020_styrian_grand_prix,2020,Spielberg,264.927,1,AllClear,False
+2020_styrian_grand_prix,2020,Spielberg,2031.938,4,SCDeployed,True
+2020_styrian_grand_prix,2020,Spielberg,2268.141,1,AllClear,True
+2020_styrian_grand_prix,2020,Spielberg,2334.114,2,Yellow,True
+2020_styrian_grand_prix,2020,Spielberg,2342.739,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,0.0,2,Yellow,False
+2020_turkish_grand_prix,2020,Istanbul,66.485,1,AllClear,False
+2020_turkish_grand_prix,2020,Istanbul,2021.378,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,2030.775,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,2089.88,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,2094.19,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,2103.673,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,2110.183,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,2137.61,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,2148.638,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,3438.09,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,3480.357,6,VSCDeployed,True
+2020_turkish_grand_prix,2020,Istanbul,3658.764,7,VSCEnding,True
+2020_turkish_grand_prix,2020,Istanbul,3673.477,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,3947.991,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,3952.931,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,4038.983,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,4050.587,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,4050.845,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,4058.36,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,4353.271,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,4363.898,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,5651.005,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,5656.959,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,6192.11,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,6215.327,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,6272.852,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,6278.466,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,6334.843,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,6345.067,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,6355.86,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,6364.11,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,6369.782,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,6379.593,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,7143.771,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,7156.77,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,7204.231,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,7209.74,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,7414.24,2,Yellow,True
+2020_turkish_grand_prix,2020,Istanbul,7422.88,1,AllClear,True
+2020_turkish_grand_prix,2020,Istanbul,8325.269,2,Yellow,False
+2020_turkish_grand_prix,2020,Istanbul,8329.317,1,AllClear,False
+2020_turkish_grand_prix,2020,Istanbul,8337.752,2,Yellow,False
+2020_tuscan_grand_prix,2020,Mugello,79.369,1,AllClear,False
+2020_tuscan_grand_prix,2020,Mugello,2030.287,2,Yellow,True
+2020_tuscan_grand_prix,2020,Mugello,2043.516,4,SCDeployed,True
+2020_tuscan_grand_prix,2020,Mugello,2795.103,1,AllClear,True
+2020_tuscan_grand_prix,2020,Mugello,2812.739,2,Yellow,True
+2020_tuscan_grand_prix,2020,Mugello,2817.296,4,SCDeployed,True
+2020_tuscan_grand_prix,2020,Mugello,2974.491,5,Red,True
+2020_tuscan_grand_prix,2020,Mugello,4451.784,1,AllClear,True
+2020_tuscan_grand_prix,2020,Mugello,7540.977,2,Yellow,True
+2020_tuscan_grand_prix,2020,Mugello,7554.264,4,SCDeployed,True
+2020_tuscan_grand_prix,2020,Mugello,7784.391,5,Red,True
+2020_tuscan_grand_prix,2020,Mugello,8881.392,1,AllClear,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,0.0,1,AllClear,False
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,6006.247,2,Yellow,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,6047.317,1,AllClear,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,6903.019,6,VSCDeployed,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,7073.608,7,VSCEnding,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,7086.176,1,AllClear,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,8438.379,2,Yellow,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,8454.313,4,SCDeployed,True
+2021_abu_dhabi_grand_prix,2021,Yas Marina Circuit,9062.298,1,AllClear,True
+2021_austrian_grand_prix,2021,Spielberg,874.915,1,AllClear,False
+2021_austrian_grand_prix,2021,Spielberg,3774.246,4,SCDeployed,True
+2021_austrian_grand_prix,2021,Spielberg,4017.843,1,AllClear,True
+2021_austrian_grand_prix,2021,Spielberg,8740.52,2,Yellow,True
+2021_austrian_grand_prix,2021,Spielberg,8802.654,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,169.68,1,AllClear,False
+2021_azerbaijan_grand_prix,2021,Baku,1659.207,2,Yellow,False
+2021_azerbaijan_grand_prix,2021,Baku,1668.096,1,AllClear,False
+2021_azerbaijan_grand_prix,2021,Baku,1706.329,2,Yellow,False
+2021_azerbaijan_grand_prix,2021,Baku,1710.945,1,AllClear,False
+2021_azerbaijan_grand_prix,2021,Baku,1937.953,2,Yellow,False
+2021_azerbaijan_grand_prix,2021,Baku,1939.329,1,AllClear,False
+2021_azerbaijan_grand_prix,2021,Baku,2007.961,2,Yellow,False
+2021_azerbaijan_grand_prix,2021,Baku,2012.467,1,AllClear,False
+2021_azerbaijan_grand_prix,2021,Baku,2464.172,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,2468.798,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,3207.543,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,3231.158,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,4529.316,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,4531.501,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,4644.211,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,4654.62,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,5277.646,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,5312.488,4,SCDeployed,True
+2021_azerbaijan_grand_prix,2021,Baku,6102.267,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,7297.754,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,7366.814,4,SCDeployed,True
+2021_azerbaijan_grand_prix,2021,Baku,7563.265,5,Red,True
+2021_azerbaijan_grand_prix,2021,Baku,7716.346,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,7824.36,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,7837.354,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,9850.459,2,Yellow,True
+2021_azerbaijan_grand_prix,2021,Baku,9856.002,1,AllClear,True
+2021_azerbaijan_grand_prix,2021,Baku,10119.043,2,Yellow,False
+2021_azerbaijan_grand_prix,2021,Baku,10242.346,1,AllClear,False
+2021_bahrain_grand_prix,2021,Sakhir,0.0,1,AllClear,False
+2021_bahrain_grand_prix,2021,Sakhir,1659.918,2,Yellow,False
+2021_bahrain_grand_prix,2021,Sakhir,1661.288,1,AllClear,False
+2021_bahrain_grand_prix,2021,Sakhir,2254.997,2,Yellow,True
+2021_bahrain_grand_prix,2021,Sakhir,2292.198,4,SCDeployed,True
+2021_bahrain_grand_prix,2021,Sakhir,2628.936,1,AllClear,True
+2021_bahrain_grand_prix,2021,Sakhir,2687.777,2,Yellow,True
+2021_bahrain_grand_prix,2021,Sakhir,2701.019,1,AllClear,True
+2021_bahrain_grand_prix,2021,Sakhir,2733.063,6,VSCDeployed,True
+2021_bahrain_grand_prix,2021,Sakhir,2776.419,7,VSCEnding,True
+2021_bahrain_grand_prix,2021,Sakhir,2789.986,1,AllClear,True
+2021_bahrain_grand_prix,2021,Sakhir,6613.169,2,Yellow,True
+2021_bahrain_grand_prix,2021,Sakhir,6620.738,1,AllClear,True
+2021_belgian_grand_prix,2021,Spa-Francorchamps,0.0,1,AllClear,False
+2021_belgian_grand_prix,2021,Spa-Francorchamps,1525.432,2,Yellow,False
+2021_belgian_grand_prix,2021,Spa-Francorchamps,1937.778,1,AllClear,False
+2021_belgian_grand_prix,2021,Spa-Francorchamps,5380.939,5,Red,False
+2021_belgian_grand_prix,2021,Spa-Francorchamps,15020.221,1,AllClear,False
+2021_belgian_grand_prix,2021,Spa-Francorchamps,15875.144,5,Red,True
+2021_british_grand_prix,2021,Silverstone,171.8,1,AllClear,False
+2021_british_grand_prix,2021,Silverstone,171.8,2,Yellow,False
+2021_british_grand_prix,2021,Silverstone,447.496,1,AllClear,False
+2021_british_grand_prix,2021,Silverstone,1287.13,2,Yellow,False
+2021_british_grand_prix,2021,Silverstone,1293.982,1,AllClear,False
+2021_british_grand_prix,2021,Silverstone,3797.629,2,Yellow,True
+2021_british_grand_prix,2021,Silverstone,3811.052,4,SCDeployed,True
+2021_british_grand_prix,2021,Silverstone,3938.849,5,Red,True
+2021_british_grand_prix,2021,Silverstone,5442.127,1,AllClear,True
+2021_british_grand_prix,2021,Silverstone,6366.806,2,Yellow,True
+2021_british_grand_prix,2021,Silverstone,6375.709,1,AllClear,True
+2021_british_grand_prix,2021,Silverstone,10374.926,2,Yellow,True
+2021_british_grand_prix,2021,Silverstone,10384.718,1,AllClear,True
+2021_dutch_grand_prix,2021,Zandvoort,0.0,1,AllClear,False
+2021_dutch_grand_prix,2021,Zandvoort,6493.346,2,Yellow,True
+2021_dutch_grand_prix,2021,Zandvoort,6500.519,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,0.0,1,AllClear,False
+2021_emilia_romagna_grand_prix,2021,Imola,213.085,2,Yellow,False
+2021_emilia_romagna_grand_prix,2021,Imola,576.333,1,AllClear,False
+2021_emilia_romagna_grand_prix,2021,Imola,2072.243,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,2076.76,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,2085.778,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,2095.943,4,SCDeployed,True
+2021_emilia_romagna_grand_prix,2021,Imola,2804.41,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,3156.021,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,3161.451,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,3436.023,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,3438.095,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,5010.732,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,5084.242,4,SCDeployed,True
+2021_emilia_romagna_grand_prix,2021,Imola,5260.736,5,Red,True
+2021_emilia_romagna_grand_prix,2021,Imola,6588.562,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,7089.632,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,7109.648,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,7344.487,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,7360.089,1,AllClear,True
+2021_emilia_romagna_grand_prix,2021,Imola,9204.703,2,Yellow,True
+2021_emilia_romagna_grand_prix,2021,Imola,9212.7,1,AllClear,True
+2021_french_grand_prix,2021,Paul Ricard,82.354,1,AllClear,False
+2021_hungarian_grand_prix,2021,Hungaroring,420.122,1,AllClear,False
+2021_hungarian_grand_prix,2021,Hungaroring,3749.505,2,Yellow,True
+2021_hungarian_grand_prix,2021,Hungaroring,3803.239,4,SCDeployed,True
+2021_hungarian_grand_prix,2021,Hungaroring,3975.187,5,Red,True
+2021_hungarian_grand_prix,2021,Hungaroring,4895.973,1,AllClear,True
+2021_hungarian_grand_prix,2021,Hungaroring,10637.504,2,Yellow,True
+2021_hungarian_grand_prix,2021,Hungaroring,10643.516,1,AllClear,True
+2021_hungarian_grand_prix,2021,Hungaroring,11311.789,2,Yellow,False
+2021_italian_grand_prix,2021,Monza,0.0,2,Yellow,False
+2021_italian_grand_prix,2021,Monza,477.07,1,AllClear,False
+2021_italian_grand_prix,2021,Monza,3781.414,2,Yellow,True
+2021_italian_grand_prix,2021,Monza,3790.01,1,AllClear,True
+2021_italian_grand_prix,2021,Monza,3801.515,6,VSCDeployed,True
+2021_italian_grand_prix,2021,Monza,3840.484,7,VSCEnding,True
+2021_italian_grand_prix,2021,Monza,3850.726,1,AllClear,True
+2021_italian_grand_prix,2021,Monza,5966.397,2,Yellow,True
+2021_italian_grand_prix,2021,Monza,5980.973,4,SCDeployed,True
+2021_italian_grand_prix,2021,Monza,6652.042,1,AllClear,True
+2021_italian_grand_prix,2021,Monza,6787.94,2,Yellow,True
+2021_italian_grand_prix,2021,Monza,6797.838,1,AllClear,True
+2021_italian_grand_prix,2021,Monza,7566.05,2,Yellow,True
+2021_italian_grand_prix,2021,Monza,7592.398,1,AllClear,True
+2021_italian_grand_prix,2021,Monza,7765.958,2,Yellow,True
+2021_italian_grand_prix,2021,Monza,7803.983,6,VSCDeployed,True
+2021_italian_grand_prix,2021,Monza,7859.312,7,VSCEnding,True
+2021_italian_grand_prix,2021,Monza,7870.949,1,AllClear,True
+2021_mexico_city_grand_prix,2021,Mexico City,0.0,2,Yellow,False
+2021_mexico_city_grand_prix,2021,Mexico City,425.555,1,AllClear,False
+2021_mexico_city_grand_prix,2021,Mexico City,3745.133,2,Yellow,True
+2021_mexico_city_grand_prix,2021,Mexico City,3782.255,4,SCDeployed,True
+2021_mexico_city_grand_prix,2021,Mexico City,4207.807,1,AllClear,True
+2021_monaco_grand_prix,2021,Monte Carlo,0.0,1,AllClear,False
+2021_portuguese_grand_prix,2021,Algarve International Circuit,0.0,1,AllClear,False
+2021_portuguese_grand_prix,2021,Algarve International Circuit,2104.391,4,SCDeployed,True
+2021_portuguese_grand_prix,2021,Algarve International Circuit,2693.571,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,3.111,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,232.277,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,239.214,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,241.194,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,245.123,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,247.302,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,255.014,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,256.35,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,258.118,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,260.445,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,272.642,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,274.814,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,3655.06,2,Yellow,False
+2021_qatar_grand_prix,2021,Lusail,3656.4,1,AllClear,False
+2021_qatar_grand_prix,2021,Lusail,6689.252,2,Yellow,True
+2021_qatar_grand_prix,2021,Lusail,6711.29,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,6723.476,2,Yellow,True
+2021_qatar_grand_prix,2021,Lusail,6734.727,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,8204.912,2,Yellow,True
+2021_qatar_grand_prix,2021,Lusail,8212.398,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,8213.692,2,Yellow,True
+2021_qatar_grand_prix,2021,Lusail,8220.909,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,8359.105,2,Yellow,True
+2021_qatar_grand_prix,2021,Lusail,8361.483,1,AllClear,True
+2021_qatar_grand_prix,2021,Lusail,8589.971,6,VSCDeployed,True
+2021_qatar_grand_prix,2021,Lusail,8747.258,7,VSCEnding,True
+2021_qatar_grand_prix,2021,Lusail,8759.667,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,0.0,1,AllClear,False
+2021_russian_grand_prix,2021,Sochi,3920.56,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,3938.804,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8539.389,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8540.695,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8543.311,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8548.703,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8628.889,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8636.244,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8643.459,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8647.039,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8914.381,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8919.19,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8932.985,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,8956.753,1,AllClear,True
+2021_russian_grand_prix,2021,Sochi,8980.179,2,Yellow,True
+2021_russian_grand_prix,2021,Sochi,9001.08,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,0.0,1,AllClear,False
+2021_saudi_arabian_grand_prix,2021,Jeddah,1853.856,2,Yellow,False
+2021_saudi_arabian_grand_prix,2021,Jeddah,1872.451,1,AllClear,False
+2021_saudi_arabian_grand_prix,2021,Jeddah,3013.042,2,Yellow,False
+2021_saudi_arabian_grand_prix,2021,Jeddah,3014.845,1,AllClear,False
+2021_saudi_arabian_grand_prix,2021,Jeddah,4558.449,2,Yellow,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,4570.264,4,SCDeployed,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,5092.688,5,Red,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,5661.474,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,6467.276,2,Yellow,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,6502.569,5,Red,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,7234.203,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,8543.419,2,Yellow,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,8590.025,6,VSCDeployed,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,8698.871,7,VSCEnding,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,8709.931,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9007.808,6,VSCDeployed,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9043.353,7,VSCEnding,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9058.271,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9182.53,6,VSCDeployed,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9612.66,7,VSCEnding,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9623.767,1,AllClear,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9892.318,6,VSCDeployed,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9926.606,7,VSCEnding,True
+2021_saudi_arabian_grand_prix,2021,Jeddah,9939.453,1,AllClear,True
+2021_spanish_grand_prix,2021,Catalunya,818.039,1,AllClear,False
+2021_spanish_grand_prix,2021,Catalunya,2602.754,2,Yellow,True
+2021_spanish_grand_prix,2021,Catalunya,2662.323,4,SCDeployed,True
+2021_spanish_grand_prix,2021,Catalunya,2927.89,1,AllClear,True
+2021_styrian_grand_prix,2021,Spielberg,0.0,1,AllClear,False
+2021_styrian_grand_prix,2021,Spielberg,2014.794,2,Yellow,True
+2021_styrian_grand_prix,2021,Spielberg,2018.604,1,AllClear,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,836.358,1,AllClear,False
+2021_s_o_paulo_grand_prix,2021,Interlagos,4133.051,4,SCDeployed,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,4555.042,1,AllClear,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,4750.057,6,VSCDeployed,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,4948.753,7,VSCEnding,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,4960.247,1,AllClear,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,6189.876,6,VSCDeployed,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,6237.781,7,VSCEnding,True
+2021_s_o_paulo_grand_prix,2021,Interlagos,6251.332,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,0.0,2,Yellow,False
+2021_turkish_grand_prix,2021,Istanbul,389.703,1,AllClear,False
+2021_turkish_grand_prix,2021,Istanbul,2010.711,2,Yellow,False
+2021_turkish_grand_prix,2021,Istanbul,2020.018,1,AllClear,False
+2021_turkish_grand_prix,2021,Istanbul,3754.6,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,3758.755,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,3821.022,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,3833.827,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,3875.505,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,3880.746,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,5829.369,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,5835.408,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,7243.862,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,7247.732,1,AllClear,True
+2021_turkish_grand_prix,2021,Istanbul,7274.067,2,Yellow,True
+2021_turkish_grand_prix,2021,Istanbul,7275.601,1,AllClear,True
+2021_united_states_grand_prix,2021,Austin,0.0,1,AllClear,False
+2021_united_states_grand_prix,2021,Austin,3772.943,2,Yellow,True
+2021_united_states_grand_prix,2021,Austin,3795.704,1,AllClear,True
+2021_united_states_grand_prix,2021,Austin,6513.645,6,VSCDeployed,True
+2021_united_states_grand_prix,2021,Austin,6533.725,7,VSCEnding,True
+2021_united_states_grand_prix,2021,Austin,6546.486,1,AllClear,True
+2021_united_states_grand_prix,2021,Austin,9091.754,2,Yellow,True
+2021_united_states_grand_prix,2021,Austin,9095.851,1,AllClear,True
+2022_abu_dhabi_grand_prix,2022,Yas Marina Circuit,0.0,1,AllClear,False
+2022_abu_dhabi_grand_prix,2022,Yas Marina Circuit,139.161,2,Yellow,False
+2022_abu_dhabi_grand_prix,2022,Yas Marina Circuit,141.239,1,AllClear,False
+2022_abu_dhabi_grand_prix,2022,Yas Marina Circuit,7217.981,2,Yellow,True
+2022_abu_dhabi_grand_prix,2022,Yas Marina Circuit,7227.096,1,AllClear,True
+2022_australian_grand_prix,2022,Melbourne,689.385,1,AllClear,False
+2022_australian_grand_prix,2022,Melbourne,3891.877,2,Yellow,True
+2022_australian_grand_prix,2022,Melbourne,3947.999,6,VSCDeployed,True
+2022_australian_grand_prix,2022,Melbourne,3994.882,4,SCDeployed,True
+2022_australian_grand_prix,2022,Melbourne,4413.242,1,AllClear,True
+2022_australian_grand_prix,2022,Melbourne,5844.288,2,Yellow,True
+2022_australian_grand_prix,2022,Melbourne,5846.582,1,AllClear,True
+2022_australian_grand_prix,2022,Melbourne,5848.643,2,Yellow,True
+2022_australian_grand_prix,2022,Melbourne,5860.082,4,SCDeployed,True
+2022_australian_grand_prix,2022,Melbourne,6330.263,1,AllClear,True
+2022_australian_grand_prix,2022,Melbourne,7377.882,6,VSCDeployed,True
+2022_australian_grand_prix,2022,Melbourne,7482.705,7,VSCEnding,True
+2022_australian_grand_prix,2022,Melbourne,7496.094,1,AllClear,True
+2022_australian_grand_prix,2022,Melbourne,9174.609,2,Yellow,False
+2022_australian_grand_prix,2022,Melbourne,9176.747,1,AllClear,False
+2022_australian_grand_prix,2022,Melbourne,9205.544,2,Yellow,False
+2022_australian_grand_prix,2022,Melbourne,9321.742,1,AllClear,False
+2022_austrian_grand_prix,2022,Spielberg,485.416,1,AllClear,False
+2022_austrian_grand_prix,2022,Spielberg,6538.964,2,Yellow,True
+2022_austrian_grand_prix,2022,Spielberg,6554.531,1,AllClear,True
+2022_austrian_grand_prix,2022,Spielberg,7758.938,2,Yellow,True
+2022_austrian_grand_prix,2022,Spielberg,7761.419,1,AllClear,True
+2022_austrian_grand_prix,2022,Spielberg,7766.637,2,Yellow,True
+2022_austrian_grand_prix,2022,Spielberg,7818.024,6,VSCDeployed,True
+2022_austrian_grand_prix,2022,Spielberg,7966.453,7,VSCEnding,True
+2022_austrian_grand_prix,2022,Spielberg,7978.041,1,AllClear,True
+2022_azerbaijan_grand_prix,2022,Baku,3.133,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,12.284,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,14.876,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,708.278,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,1240.673,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,1267.849,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,3097.173,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,3103.773,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,3107.484,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,3127.769,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,3134.69,2,Yellow,False
+2022_azerbaijan_grand_prix,2022,Baku,3144.748,1,AllClear,False
+2022_azerbaijan_grand_prix,2022,Baku,4690.247,2,Yellow,True
+2022_azerbaijan_grand_prix,2022,Baku,4749.213,6,VSCDeployed,True
+2022_azerbaijan_grand_prix,2022,Baku,4866.431,7,VSCEnding,True
+2022_azerbaijan_grand_prix,2022,Baku,4880.621,1,AllClear,True
+2022_azerbaijan_grand_prix,2022,Baku,5186.185,2,Yellow,True
+2022_azerbaijan_grand_prix,2022,Baku,5192.065,1,AllClear,True
+2022_azerbaijan_grand_prix,2022,Baku,7365.972,2,Yellow,True
+2022_azerbaijan_grand_prix,2022,Baku,7402.133,6,VSCDeployed,True
+2022_azerbaijan_grand_prix,2022,Baku,7647.871,7,VSCEnding,True
+2022_azerbaijan_grand_prix,2022,Baku,7660.908,1,AllClear,True
+2022_azerbaijan_grand_prix,2022,Baku,9508.902,2,Yellow,True
+2022_bahrain_grand_prix,2022,Sakhir,816.667,1,AllClear,False
+2022_bahrain_grand_prix,2022,Sakhir,5149.895,2,Yellow,True
+2022_bahrain_grand_prix,2022,Sakhir,5158.557,1,AllClear,True
+2022_bahrain_grand_prix,2022,Sakhir,8239.828,6,VSCDeployed,True
+2022_bahrain_grand_prix,2022,Sakhir,8259.726,4,SCDeployed,True
+2022_bahrain_grand_prix,2022,Sakhir,8934.157,1,AllClear,True
+2022_bahrain_grand_prix,2022,Sakhir,9533.199,2,Yellow,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,89.745,1,AllClear,False
+2022_belgian_grand_prix,2022,Spa-Francorchamps,1837.879,2,Yellow,False
+2022_belgian_grand_prix,2022,Spa-Francorchamps,1869.838,1,AllClear,False
+2022_belgian_grand_prix,2022,Spa-Francorchamps,3806.855,2,Yellow,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,3812.069,1,AllClear,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,3918.853,2,Yellow,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,3951.78,4,SCDeployed,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,4377.77,1,AllClear,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,8920.049,2,Yellow,True
+2022_belgian_grand_prix,2022,Spa-Francorchamps,9056.014,1,AllClear,False
+2022_british_grand_prix,2022,Silverstone,0.0,1,AllClear,False
+2022_british_grand_prix,2022,Silverstone,3746.276,2,Yellow,True
+2022_british_grand_prix,2022,Silverstone,3758.097,5,Red,True
+2022_british_grand_prix,2022,Silverstone,6842.388,1,AllClear,True
+2022_british_grand_prix,2022,Silverstone,7913.059,2,Yellow,True
+2022_british_grand_prix,2022,Silverstone,7923.034,1,AllClear,True
+2022_british_grand_prix,2022,Silverstone,10558.711,2,Yellow,True
+2022_british_grand_prix,2022,Silverstone,10571.429,4,SCDeployed,True
+2022_british_grand_prix,2022,Silverstone,11091.2,1,AllClear,True
+2022_british_grand_prix,2022,Silverstone,12051.705,2,Yellow,True
+2022_british_grand_prix,2022,Silverstone,12167.062,1,AllClear,False
+2022_canadian_grand_prix,2022,Montreal,0.0,2,Yellow,False
+2022_canadian_grand_prix,2022,Montreal,361.85,1,AllClear,False
+2022_canadian_grand_prix,2022,Montreal,4366.079,2,Yellow,True
+2022_canadian_grand_prix,2022,Montreal,4391.665,6,VSCDeployed,True
+2022_canadian_grand_prix,2022,Montreal,4555.176,7,VSCEnding,True
+2022_canadian_grand_prix,2022,Montreal,4569.743,1,AllClear,True
+2022_canadian_grand_prix,2022,Montreal,5272.759,2,Yellow,True
+2022_canadian_grand_prix,2022,Montreal,5290.13,6,VSCDeployed,True
+2022_canadian_grand_prix,2022,Montreal,5375.617,7,VSCEnding,True
+2022_canadian_grand_prix,2022,Montreal,5389.731,1,AllClear,True
+2022_canadian_grand_prix,2022,Montreal,7595.092,2,Yellow,True
+2022_canadian_grand_prix,2022,Montreal,7639.35,4,SCDeployed,True
+2022_canadian_grand_prix,2022,Montreal,8285.44,1,AllClear,True
+2022_dutch_grand_prix,2022,Zandvoort,0.0,1,AllClear,False
+2022_dutch_grand_prix,2022,Zandvoort,3820.534,2,Yellow,True
+2022_dutch_grand_prix,2022,Zandvoort,3826.992,1,AllClear,True
+2022_dutch_grand_prix,2022,Zandvoort,3984.939,2,Yellow,True
+2022_dutch_grand_prix,2022,Zandvoort,3988.074,1,AllClear,True
+2022_dutch_grand_prix,2022,Zandvoort,7079.631,2,Yellow,True
+2022_dutch_grand_prix,2022,Zandvoort,7140.629,1,AllClear,True
+2022_dutch_grand_prix,2022,Zandvoort,7319.716,2,Yellow,True
+2022_dutch_grand_prix,2022,Zandvoort,7348.234,6,VSCDeployed,True
+2022_dutch_grand_prix,2022,Zandvoort,7563.103,7,VSCEnding,True
+2022_dutch_grand_prix,2022,Zandvoort,7576.78,1,AllClear,True
+2022_dutch_grand_prix,2022,Zandvoort,7981.978,2,Yellow,True
+2022_dutch_grand_prix,2022,Zandvoort,8058.971,4,SCDeployed,True
+2022_dutch_grand_prix,2022,Zandvoort,8626.597,1,AllClear,True
+2022_emilia_romagna_grand_prix,2022,Imola,0.0,1,AllClear,False
+2022_emilia_romagna_grand_prix,2022,Imola,3743.363,2,Yellow,True
+2022_emilia_romagna_grand_prix,2022,Imola,3793.645,4,SCDeployed,True
+2022_emilia_romagna_grand_prix,2022,Imola,4253.647,1,AllClear,True
+2022_emilia_romagna_grand_prix,2022,Imola,6132.719,2,Yellow,True
+2022_emilia_romagna_grand_prix,2022,Imola,6139.717,1,AllClear,True
+2022_emilia_romagna_grand_prix,2022,Imola,8445.792,2,Yellow,True
+2022_emilia_romagna_grand_prix,2022,Imola,8455.223,1,AllClear,True
+2022_french_grand_prix,2022,Paul Ricard,0.0,1,AllClear,False
+2022_french_grand_prix,2022,Paul Ricard,920.751,2,Yellow,False
+2022_french_grand_prix,2022,Paul Ricard,923.161,1,AllClear,False
+2022_french_grand_prix,2022,Paul Ricard,924.861,2,Yellow,False
+2022_french_grand_prix,2022,Paul Ricard,927.74,1,AllClear,False
+2022_french_grand_prix,2022,Paul Ricard,2622.474,2,Yellow,True
+2022_french_grand_prix,2022,Paul Ricard,2637.738,1,AllClear,True
+2022_french_grand_prix,2022,Paul Ricard,4315.277,2,Yellow,True
+2022_french_grand_prix,2022,Paul Ricard,4335.584,4,SCDeployed,True
+2022_french_grand_prix,2022,Paul Ricard,4682.505,1,AllClear,True
+2022_french_grand_prix,2022,Paul Ricard,4878.845,2,Yellow,True
+2022_french_grand_prix,2022,Paul Ricard,4897.0,1,AllClear,True
+2022_french_grand_prix,2022,Paul Ricard,6421.605,2,Yellow,True
+2022_french_grand_prix,2022,Paul Ricard,6427.661,1,AllClear,True
+2022_french_grand_prix,2022,Paul Ricard,7504.377,2,Yellow,True
+2022_french_grand_prix,2022,Paul Ricard,7547.311,6,VSCDeployed,True
+2022_french_grand_prix,2022,Paul Ricard,7605.7,7,VSCEnding,True
+2022_french_grand_prix,2022,Paul Ricard,7664.438,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,0.0,2,Yellow,False
+2022_hungarian_grand_prix,2022,Hungaroring,256.015,1,AllClear,False
+2022_hungarian_grand_prix,2022,Hungaroring,3767.449,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,3780.518,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,3815.598,6,VSCDeployed,True
+2022_hungarian_grand_prix,2022,Hungaroring,3942.914,7,VSCEnding,True
+2022_hungarian_grand_prix,2022,Hungaroring,3953.098,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,6701.509,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,6716.165,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,7244.321,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,7246.696,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,7759.027,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,7761.966,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,7766.516,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,7768.57,1,AllClear,True
+2022_hungarian_grand_prix,2022,Hungaroring,9419.872,2,Yellow,True
+2022_hungarian_grand_prix,2022,Hungaroring,9456.563,6,VSCDeployed,True
+2022_hungarian_grand_prix,2022,Hungaroring,9567.997,7,VSCEnding,True
+2022_hungarian_grand_prix,2022,Hungaroring,9581.769,1,AllClear,True
+2022_italian_grand_prix,2022,Monza,433.128,1,AllClear,False
+2022_italian_grand_prix,2022,Monza,433.128,2,Yellow,False
+2022_italian_grand_prix,2022,Monza,512.384,1,AllClear,False
+2022_italian_grand_prix,2022,Monza,4698.928,2,Yellow,True
+2022_italian_grand_prix,2022,Monza,4708.703,1,AllClear,True
+2022_italian_grand_prix,2022,Monza,4709.579,2,Yellow,True
+2022_italian_grand_prix,2022,Monza,4730.912,6,VSCDeployed,True
+2022_italian_grand_prix,2022,Monza,4801.263,7,VSCEnding,True
+2022_italian_grand_prix,2022,Monza,4814.67,1,AllClear,True
+2022_italian_grand_prix,2022,Monza,7782.002,2,Yellow,True
+2022_italian_grand_prix,2022,Monza,7843.523,4,SCDeployed,True
+2022_japanese_grand_prix,2022,Suzuka,0.0,1,AllClear,False
+2022_japanese_grand_prix,2022,Suzuka,3772.655,2,Yellow,True
+2022_japanese_grand_prix,2022,Suzuka,3792.328,1,AllClear,True
+2022_japanese_grand_prix,2022,Suzuka,3827.819,2,Yellow,True
+2022_japanese_grand_prix,2022,Suzuka,3850.0,4,SCDeployed,True
+2022_japanese_grand_prix,2022,Suzuka,4032.953,5,Red,True
+2022_japanese_grand_prix,2022,Suzuka,11027.299,1,AllClear,True
+2022_mexico_city_grand_prix,2022,Mexico City,2.936,2,Yellow,False
+2022_mexico_city_grand_prix,2022,Mexico City,391.711,1,AllClear,False
+2022_mexico_city_grand_prix,2022,Mexico City,9094.69,2,Yellow,True
+2022_mexico_city_grand_prix,2022,Mexico City,9117.09,6,VSCDeployed,True
+2022_mexico_city_grand_prix,2022,Mexico City,9170.946,7,VSCEnding,True
+2022_mexico_city_grand_prix,2022,Mexico City,9182.399,1,AllClear,True
+2022_miami_grand_prix,2022,Miami,128.769,1,AllClear,False
+2022_miami_grand_prix,2022,Miami,5581.398,2,Yellow,True
+2022_miami_grand_prix,2022,Miami,5591.895,1,AllClear,True
+2022_miami_grand_prix,2022,Miami,7528.249,2,Yellow,True
+2022_miami_grand_prix,2022,Miami,7528.608,6,VSCDeployed,True
+2022_miami_grand_prix,2022,Miami,7609.739,4,SCDeployed,True
+2022_miami_grand_prix,2022,Miami,8382.516,1,AllClear,True
+2022_miami_grand_prix,2022,Miami,8409.086,2,Yellow,True
+2022_miami_grand_prix,2022,Miami,8410.661,1,AllClear,True
+2022_miami_grand_prix,2022,Miami,9062.228,2,Yellow,True
+2022_miami_grand_prix,2022,Miami,9069.097,1,AllClear,True
+2022_miami_grand_prix,2022,Miami,9298.268,2,Yellow,True
+2022_miami_grand_prix,2022,Miami,9299.877,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,0.0,1,AllClear,False
+2022_monaco_grand_prix,2022,Monte Carlo,1531.516,2,Yellow,False
+2022_monaco_grand_prix,2022,Monte Carlo,1537.692,1,AllClear,False
+2022_monaco_grand_prix,2022,Monte Carlo,3063.026,2,Yellow,False
+2022_monaco_grand_prix,2022,Monte Carlo,3073.019,1,AllClear,False
+2022_monaco_grand_prix,2022,Monte Carlo,4762.344,5,Red,False
+2022_monaco_grand_prix,2022,Monte Carlo,7338.135,1,AllClear,False
+2022_monaco_grand_prix,2022,Monte Carlo,7559.441,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,7575.238,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,7641.514,4,SCDeployed,True
+2022_monaco_grand_prix,2022,Monte Carlo,7717.509,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,8067.027,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,8069.64,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,8505.327,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,8512.47,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,8579.472,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,8586.994,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,9195.824,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,9199.417,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,9474.716,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,9481.377,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,9992.826,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,10006.261,6,VSCDeployed,True
+2022_monaco_grand_prix,2022,Monte Carlo,10113.853,4,SCDeployed,True
+2022_monaco_grand_prix,2022,Monte Carlo,10442.815,5,Red,True
+2022_monaco_grand_prix,2022,Monte Carlo,11408.667,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,13803.263,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,13810.544,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,14075.0,2,Yellow,True
+2022_monaco_grand_prix,2022,Monte Carlo,14083.128,1,AllClear,True
+2022_monaco_grand_prix,2022,Monte Carlo,14660.991,2,Yellow,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,0.0,1,AllClear,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,106.583,2,Yellow,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,660.955,1,AllClear,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,1446.423,2,Yellow,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,1862.766,1,AllClear,False
+2022_saudi_arabian_grand_prix,2022,Jeddah,5226.24,2,Yellow,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,5252.923,6,VSCDeployed,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,5271.962,4,SCDeployed,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,5920.471,1,AllClear,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,7513.559,2,Yellow,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,7580.738,6,VSCDeployed,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,7884.173,7,VSCEnding,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,7896.808,1,AllClear,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,8612.259,2,Yellow,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,8619.541,1,AllClear,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,8620.529,2,Yellow,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,8628.232,1,AllClear,True
+2022_saudi_arabian_grand_prix,2022,Jeddah,8652.424,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,897.999,1,AllClear,False
+2022_singapore_grand_prix,2022,Singapore,2888.38,2,Yellow,False
+2022_singapore_grand_prix,2022,Singapore,4787.419,1,AllClear,False
+2022_singapore_grand_prix,2022,Singapore,5846.264,2,Yellow,False
+2022_singapore_grand_prix,2022,Singapore,6406.991,1,AllClear,False
+2022_singapore_grand_prix,2022,Singapore,7726.566,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,7728.063,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,8482.302,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,8488.424,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,8505.12,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,8617.736,4,SCDeployed,True
+2022_singapore_grand_prix,2022,Singapore,9005.688,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,10291.439,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,10328.287,6,VSCDeployed,True
+2022_singapore_grand_prix,2022,Singapore,10500.727,7,VSCEnding,True
+2022_singapore_grand_prix,2022,Singapore,10511.3,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,10845.695,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,10867.906,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,10873.091,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,10922.127,6,VSCDeployed,True
+2022_singapore_grand_prix,2022,Singapore,11006.325,7,VSCEnding,True
+2022_singapore_grand_prix,2022,Singapore,11018.22,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,11129.126,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,11216.303,6,VSCDeployed,True
+2022_singapore_grand_prix,2022,Singapore,11455.964,7,VSCEnding,True
+2022_singapore_grand_prix,2022,Singapore,11470.227,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,11820.351,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,11826.68,1,AllClear,True
+2022_singapore_grand_prix,2022,Singapore,12168.614,2,Yellow,True
+2022_singapore_grand_prix,2022,Singapore,12209.51,4,SCDeployed,True
+2022_singapore_grand_prix,2022,Singapore,12798.832,1,AllClear,True
+2022_spanish_grand_prix,2022,Catalunya,0.0,2,Yellow,False
+2022_spanish_grand_prix,2022,Catalunya,450.185,1,AllClear,False
+2022_spanish_grand_prix,2022,Catalunya,3767.426,2,Yellow,True
+2022_spanish_grand_prix,2022,Catalunya,3779.996,1,AllClear,True
+2022_spanish_grand_prix,2022,Catalunya,4296.002,2,Yellow,True
+2022_spanish_grand_prix,2022,Catalunya,4308.338,1,AllClear,True
+2022_spanish_grand_prix,2022,Catalunya,4465.457,2,Yellow,True
+2022_spanish_grand_prix,2022,Catalunya,4473.638,1,AllClear,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,810.735,1,AllClear,False
+2022_s_o_paulo_grand_prix,2022,Interlagos,3754.787,2,Yellow,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,3764.831,4,SCDeployed,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,4372.027,1,AllClear,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,4429.89,2,Yellow,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,4441.337,1,AllClear,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,7902.913,2,Yellow,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,7965.52,6,VSCDeployed,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,8123.432,4,SCDeployed,True
+2022_s_o_paulo_grand_prix,2022,Interlagos,8712.153,1,AllClear,True
+2022_united_states_grand_prix,2022,Austin,0.0,1,AllClear,False
+2022_united_states_grand_prix,2022,Austin,606.521,2,Yellow,False
+2022_united_states_grand_prix,2022,Austin,608.261,1,AllClear,False
+2022_united_states_grand_prix,2022,Austin,885.524,2,Yellow,False
+2022_united_states_grand_prix,2022,Austin,887.025,1,AllClear,False
+2022_united_states_grand_prix,2022,Austin,888.446,2,Yellow,False
+2022_united_states_grand_prix,2022,Austin,890.265,1,AllClear,False
+2022_united_states_grand_prix,2022,Austin,930.757,2,Yellow,False
+2022_united_states_grand_prix,2022,Austin,934.166,1,AllClear,False
+2022_united_states_grand_prix,2022,Austin,3774.062,2,Yellow,True
+2022_united_states_grand_prix,2022,Austin,3778.311,1,AllClear,True
+2022_united_states_grand_prix,2022,Austin,5554.068,2,Yellow,True
+2022_united_states_grand_prix,2022,Austin,5586.788,4,SCDeployed,True
+2022_united_states_grand_prix,2022,Austin,6114.8,1,AllClear,True
+2022_united_states_grand_prix,2022,Austin,6185.66,2,Yellow,True
+2022_united_states_grand_prix,2022,Austin,6193.471,4,SCDeployed,True
+2022_united_states_grand_prix,2022,Austin,6739.096,1,AllClear,True
+2023_abu_dhabi_grand_prix,2023,Yas Marina Circuit,797.86,1,AllClear,False
+2023_abu_dhabi_grand_prix,2023,Yas Marina Circuit,1354.031,2,Yellow,False
+2023_abu_dhabi_grand_prix,2023,Yas Marina Circuit,1356.594,1,AllClear,False
+2023_australian_grand_prix,2023,Melbourne,0.0,2,Yellow,False
+2023_australian_grand_prix,2023,Melbourne,787.538,1,AllClear,False
+2023_australian_grand_prix,2023,Melbourne,1847.338,2,Yellow,False
+2023_australian_grand_prix,2023,Melbourne,2352.957,1,AllClear,False
+2023_australian_grand_prix,2023,Melbourne,3764.534,2,Yellow,True
+2023_australian_grand_prix,2023,Melbourne,3805.831,4,SCDeployed,True
+2023_australian_grand_prix,2023,Melbourne,4090.984,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,4390.543,2,Yellow,True
+2023_australian_grand_prix,2023,Melbourne,4403.246,4,SCDeployed,True
+2023_australian_grand_prix,2023,Melbourne,4561.056,5,Red,True
+2023_australian_grand_prix,2023,Melbourne,5501.671,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,6454.722,6,VSCDeployed,True
+2023_australian_grand_prix,2023,Melbourne,6577.049,7,VSCEnding,True
+2023_australian_grand_prix,2023,Melbourne,6591.267,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,9389.985,2,Yellow,True
+2023_australian_grand_prix,2023,Melbourne,9398.329,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,9450.688,4,SCDeployed,True
+2023_australian_grand_prix,2023,Melbourne,9606.264,5,Red,True
+2023_australian_grand_prix,2023,Melbourne,10208.585,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,10753.048,2,Yellow,True
+2023_australian_grand_prix,2023,Melbourne,10765.329,5,Red,True
+2023_australian_grand_prix,2023,Melbourne,12134.751,1,AllClear,True
+2023_australian_grand_prix,2023,Melbourne,12964.835,5,Red,False
+2023_austrian_grand_prix,2023,Spielberg,631.151,1,AllClear,False
+2023_austrian_grand_prix,2023,Spielberg,3731.953,2,Yellow,True
+2023_austrian_grand_prix,2023,Spielberg,3737.938,1,AllClear,True
+2023_austrian_grand_prix,2023,Spielberg,3775.281,4,SCDeployed,True
+2023_austrian_grand_prix,2023,Spielberg,4005.308,1,AllClear,True
+2023_austrian_grand_prix,2023,Spielberg,4715.546,2,Yellow,True
+2023_austrian_grand_prix,2023,Spielberg,4791.372,6,VSCDeployed,True
+2023_austrian_grand_prix,2023,Spielberg,4918.635,7,VSCEnding,True
+2023_austrian_grand_prix,2023,Spielberg,4930.62,1,AllClear,True
+2023_azerbaijan_grand_prix,2023,Baku,0.0,1,AllClear,False
+2023_azerbaijan_grand_prix,2023,Baku,300.728,2,Yellow,False
+2023_azerbaijan_grand_prix,2023,Baku,307.931,1,AllClear,False
+2023_azerbaijan_grand_prix,2023,Baku,682.236,2,Yellow,False
+2023_azerbaijan_grand_prix,2023,Baku,725.735,1,AllClear,False
+2023_azerbaijan_grand_prix,2023,Baku,794.953,2,Yellow,False
+2023_azerbaijan_grand_prix,2023,Baku,809.625,1,AllClear,False
+2023_azerbaijan_grand_prix,2023,Baku,3844.913,2,Yellow,True
+2023_azerbaijan_grand_prix,2023,Baku,3862.382,1,AllClear,True
+2023_azerbaijan_grand_prix,2023,Baku,4800.63,2,Yellow,True
+2023_azerbaijan_grand_prix,2023,Baku,4808.13,1,AllClear,True
+2023_azerbaijan_grand_prix,2023,Baku,4822.927,2,Yellow,True
+2023_azerbaijan_grand_prix,2023,Baku,4882.441,4,SCDeployed,True
+2023_azerbaijan_grand_prix,2023,Baku,5322.308,1,AllClear,True
+2023_azerbaijan_grand_prix,2023,Baku,5683.021,2,Yellow,True
+2023_azerbaijan_grand_prix,2023,Baku,5684.208,1,AllClear,True
+2023_azerbaijan_grand_prix,2023,Baku,9084.334,2,Yellow,True
+2023_azerbaijan_grand_prix,2023,Baku,9086.428,1,AllClear,True
+2023_bahrain_grand_prix,2023,Sakhir,328.637,1,AllClear,False
+2023_bahrain_grand_prix,2023,Sakhir,1319.04,2,Yellow,False
+2023_bahrain_grand_prix,2023,Sakhir,1323.165,1,AllClear,False
+2023_bahrain_grand_prix,2023,Sakhir,3787.651,2,Yellow,True
+2023_bahrain_grand_prix,2023,Sakhir,3788.151,1,AllClear,True
+2023_bahrain_grand_prix,2023,Sakhir,3855.978,2,Yellow,True
+2023_bahrain_grand_prix,2023,Sakhir,3891.243,1,AllClear,True
+2023_bahrain_grand_prix,2023,Sakhir,7739.83,2,Yellow,True
+2023_bahrain_grand_prix,2023,Sakhir,7758.298,6,VSCDeployed,True
+2023_bahrain_grand_prix,2023,Sakhir,7853.875,7,VSCEnding,True
+2023_bahrain_grand_prix,2023,Sakhir,7866.437,1,AllClear,True
+2023_belgian_grand_prix,2023,Spa-Francorchamps,0.0,2,Yellow,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,356.684,1,AllClear,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,1716.184,2,Yellow,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,1790.105,1,AllClear,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,3073.731,2,Yellow,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,3095.715,1,AllClear,False
+2023_belgian_grand_prix,2023,Spa-Francorchamps,3929.425,2,Yellow,True
+2023_belgian_grand_prix,2023,Spa-Francorchamps,4025.236,1,AllClear,True
+2023_belgian_grand_prix,2023,Spa-Francorchamps,4038.799,2,Yellow,True
+2023_belgian_grand_prix,2023,Spa-Francorchamps,4045.111,1,AllClear,True
+2023_belgian_grand_prix,2023,Spa-Francorchamps,8723.966,2,Yellow,True
+2023_british_grand_prix,2023,Silverstone,662.039,1,AllClear,False
+2023_british_grand_prix,2023,Silverstone,6706.307,2,Yellow,True
+2023_british_grand_prix,2023,Silverstone,6712.838,6,VSCDeployed,True
+2023_british_grand_prix,2023,Silverstone,6796.633,4,SCDeployed,True
+2023_british_grand_prix,2023,Silverstone,7550.823,1,AllClear,True
+2023_canadian_grand_prix,2023,Montreal,0.0,1,AllClear,False
+2023_canadian_grand_prix,2023,Montreal,1220.945,2,Yellow,False
+2023_canadian_grand_prix,2023,Montreal,1315.974,1,AllClear,False
+2023_canadian_grand_prix,2023,Montreal,1480.94,2,Yellow,False
+2023_canadian_grand_prix,2023,Montreal,1489.143,1,AllClear,False
+2023_canadian_grand_prix,2023,Montreal,4247.938,2,Yellow,True
+2023_canadian_grand_prix,2023,Montreal,4288.125,6,VSCDeployed,True
+2023_canadian_grand_prix,2023,Montreal,4323.077,7,VSCEnding,True
+2023_canadian_grand_prix,2023,Montreal,4334.311,1,AllClear,True
+2023_canadian_grand_prix,2023,Montreal,4658.759,2,Yellow,True
+2023_canadian_grand_prix,2023,Montreal,4663.165,1,AllClear,True
+2023_canadian_grand_prix,2023,Montreal,4664.509,4,SCDeployed,True
+2023_canadian_grand_prix,2023,Montreal,5176.875,1,AllClear,True
+2023_canadian_grand_prix,2023,Montreal,6160.014,2,Yellow,True
+2023_canadian_grand_prix,2023,Montreal,6163.295,1,AllClear,True
+2023_canadian_grand_prix,2023,Montreal,6657.036,2,Yellow,True
+2023_canadian_grand_prix,2023,Montreal,6715.597,1,AllClear,True
+2023_dutch_grand_prix,2023,Zandvoort,0.0,1,AllClear,False
+2023_dutch_grand_prix,2023,Zandvoort,1200.958,2,Yellow,False
+2023_dutch_grand_prix,2023,Zandvoort,1203.458,1,AllClear,False
+2023_dutch_grand_prix,2023,Zandvoort,1221.176,2,Yellow,False
+2023_dutch_grand_prix,2023,Zandvoort,1232.692,1,AllClear,False
+2023_dutch_grand_prix,2023,Zandvoort,5064.561,2,Yellow,True
+2023_dutch_grand_prix,2023,Zandvoort,5104.107,4,SCDeployed,True
+2023_dutch_grand_prix,2023,Zandvoort,5718.487,1,AllClear,True
+2023_dutch_grand_prix,2023,Zandvoort,8902.821,2,Yellow,True
+2023_dutch_grand_prix,2023,Zandvoort,8910.133,1,AllClear,True
+2023_dutch_grand_prix,2023,Zandvoort,8950.289,2,Yellow,True
+2023_dutch_grand_prix,2023,Zandvoort,8968.507,6,VSCDeployed,True
+2023_dutch_grand_prix,2023,Zandvoort,9015.725,5,Red,True
+2023_dutch_grand_prix,2023,Zandvoort,11378.621,1,AllClear,True
+2023_dutch_grand_prix,2023,Zandvoort,11593.226,4,SCDeployed,True
+2023_dutch_grand_prix,2023,Zandvoort,11863.893,1,AllClear,True
+2023_hungarian_grand_prix,2023,Hungaroring,0.0,1,AllClear,False
+2023_hungarian_grand_prix,2023,Hungaroring,3739.824,2,Yellow,True
+2023_hungarian_grand_prix,2023,Hungaroring,3748.793,1,AllClear,True
+2023_hungarian_grand_prix,2023,Hungaroring,9457.432,2,Yellow,True
+2023_hungarian_grand_prix,2023,Hungaroring,9464.791,1,AllClear,True
+2023_italian_grand_prix,2023,Monza,112.215,1,AllClear,False
+2023_italian_grand_prix,2023,Monza,3758.176,2,Yellow,False
+2023_italian_grand_prix,2023,Monza,4320.217,1,AllClear,False
+2023_japanese_grand_prix,2023,Suzuka,47.74,1,AllClear,False
+2023_japanese_grand_prix,2023,Suzuka,3810.609,2,Yellow,True
+2023_japanese_grand_prix,2023,Suzuka,3816.406,1,AllClear,True
+2023_japanese_grand_prix,2023,Suzuka,3856.546,4,SCDeployed,True
+2023_japanese_grand_prix,2023,Suzuka,4375.099,1,AllClear,True
+2023_japanese_grand_prix,2023,Suzuka,5174.398,2,Yellow,True
+2023_japanese_grand_prix,2023,Suzuka,5193.71,1,AllClear,True
+2023_japanese_grand_prix,2023,Suzuka,5312.895,6,VSCDeployed,True
+2023_japanese_grand_prix,2023,Suzuka,5374.785,7,VSCEnding,True
+2023_japanese_grand_prix,2023,Suzuka,5389.738,1,AllClear,True
+2023_japanese_grand_prix,2023,Suzuka,9427.447,2,Yellow,False
+2023_japanese_grand_prix,2023,Suzuka,9452.635,1,AllClear,False
+2023_las_vegas_grand_prix,2023,Las Vegas,0.0,1,AllClear,False
+2023_las_vegas_grand_prix,2023,Las Vegas,855.761,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,860.652,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,869.183,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,878.12,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,946.666,6,VSCDeployed,True
+2023_las_vegas_grand_prix,2023,Las Vegas,1063.867,7,VSCEnding,True
+2023_las_vegas_grand_prix,2023,Las Vegas,1075.538,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,1155.771,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,1164.896,4,SCDeployed,True
+2023_las_vegas_grand_prix,2023,Las Vegas,1675.262,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,2455.53,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,2456.67,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,3052.519,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,3054.691,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,3682.07,4,SCDeployed,True
+2023_las_vegas_grand_prix,2023,Las Vegas,4034.721,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5192.481,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5194.184,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5832.986,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5840.361,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5979.077,2,Yellow,True
+2023_las_vegas_grand_prix,2023,Las Vegas,5988.061,1,AllClear,True
+2023_las_vegas_grand_prix,2023,Las Vegas,6280.681,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,0.0,2,Yellow,False
+2023_mexico_city_grand_prix,2023,Mexico City,473.47,1,AllClear,False
+2023_mexico_city_grand_prix,2023,Mexico City,1265.41,2,Yellow,False
+2023_mexico_city_grand_prix,2023,Mexico City,2124.238,1,AllClear,False
+2023_mexico_city_grand_prix,2023,Mexico City,3756.381,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,3767.162,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,4084.985,6,VSCDeployed,True
+2023_mexico_city_grand_prix,2023,Mexico City,4161.515,7,VSCEnding,True
+2023_mexico_city_grand_prix,2023,Mexico City,4174.046,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,4382.902,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,4383.933,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,6483.943,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,6503.927,4,SCDeployed,True
+2023_mexico_city_grand_prix,2023,Mexico City,6653.065,5,Red,True
+2023_mexico_city_grand_prix,2023,Mexico City,7602.923,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,7939.214,4,SCDeployed,True
+2023_mexico_city_grand_prix,2023,Mexico City,8028.634,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,9233.613,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,9248.394,1,AllClear,True
+2023_mexico_city_grand_prix,2023,Mexico City,10736.009,2,Yellow,True
+2023_mexico_city_grand_prix,2023,Mexico City,10747.259,1,AllClear,True
+2023_miami_grand_prix,2023,Miami,0.0,1,AllClear,False
+2023_miami_grand_prix,2023,Miami,1180.236,2,Yellow,False
+2023_miami_grand_prix,2023,Miami,1183.236,1,AllClear,False
+2023_miami_grand_prix,2023,Miami,1185.33,2,Yellow,False
+2023_miami_grand_prix,2023,Miami,1188.345,1,AllClear,False
+2023_monaco_grand_prix,2023,Monte Carlo,0.0,1,AllClear,False
+2023_monaco_grand_prix,2023,Monte Carlo,398.603,2,Yellow,False
+2023_monaco_grand_prix,2023,Monte Carlo,412.259,1,AllClear,False
+2023_monaco_grand_prix,2023,Monte Carlo,1191.886,2,Yellow,False
+2023_monaco_grand_prix,2023,Monte Carlo,1326.399,1,AllClear,False
+2023_monaco_grand_prix,2023,Monte Carlo,3761.403,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,3763.872,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,4613.044,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,4670.246,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,4809.353,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,4819.681,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8023.686,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8030.999,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8032.358,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8067.67,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8074.107,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8146.465,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8149.637,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8154.371,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8348.462,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8364.555,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8409.367,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8422.585,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8530.974,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8568.864,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,8671.143,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,8683.94,1,AllClear,True
+2023_monaco_grand_prix,2023,Monte Carlo,9420.864,2,Yellow,True
+2023_monaco_grand_prix,2023,Monte Carlo,9451.864,1,AllClear,True
+2023_qatar_grand_prix,2023,Lusail,693.566,1,AllClear,False
+2023_qatar_grand_prix,2023,Lusail,3768.255,2,Yellow,True
+2023_qatar_grand_prix,2023,Lusail,3822.88,4,SCDeployed,True
+2023_qatar_grand_prix,2023,Lusail,4283.546,1,AllClear,True
+2023_qatar_grand_prix,2023,Lusail,6875.955,2,Yellow,True
+2023_qatar_grand_prix,2023,Lusail,6878.877,1,AllClear,True
+2023_qatar_grand_prix,2023,Lusail,7589.759,2,Yellow,True
+2023_qatar_grand_prix,2023,Lusail,7592.791,1,AllClear,True
+2023_saudi_arabian_grand_prix,2023,Jeddah,0.0,1,AllClear,False
+2023_saudi_arabian_grand_prix,2023,Jeddah,5372.087,2,Yellow,True
+2023_saudi_arabian_grand_prix,2023,Jeddah,5411.102,4,SCDeployed,True
+2023_saudi_arabian_grand_prix,2023,Jeddah,5847.407,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,0.0,1,AllClear,False
+2023_singapore_grand_prix,2023,Singapore,3860.881,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,3866.069,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,3877.49,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,3895.006,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,5643.392,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,5663.252,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,5740.282,4,SCDeployed,True
+2023_singapore_grand_prix,2023,Singapore,6109.293,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,8170.019,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,8225.534,6,VSCDeployed,True
+2023_singapore_grand_prix,2023,Singapore,8429.032,7,VSCEnding,True
+2023_singapore_grand_prix,2023,Singapore,8443.673,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,8626.874,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,8642.795,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,9221.851,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,9224.273,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,9785.72,2,Yellow,True
+2023_singapore_grand_prix,2023,Singapore,9806.282,1,AllClear,True
+2023_singapore_grand_prix,2023,Singapore,10117.888,2,Yellow,True
+2023_spanish_grand_prix,2023,Catalunya,0.0,1,AllClear,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,0.0,1,AllClear,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3600.637,2,Yellow,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3613.856,1,AllClear,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3614.2,2,Yellow,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3646.199,1,AllClear,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3660.34,2,Yellow,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3675.23,1,AllClear,False
+2023_s_o_paulo_grand_prix,2023,Interlagos,3752.198,2,Yellow,True
+2023_s_o_paulo_grand_prix,2023,Interlagos,3770.182,4,SCDeployed,True
+2023_s_o_paulo_grand_prix,2023,Interlagos,3935.568,5,Red,True
+2023_s_o_paulo_grand_prix,2023,Interlagos,5211.553,1,AllClear,True
+2023_united_states_grand_prix,2023,Austin,0.0,1,AllClear,False
+2023_united_states_grand_prix,2023,Austin,1749.831,2,Yellow,False
+2023_united_states_grand_prix,2023,Austin,1752.018,1,AllClear,False
+2023_united_states_grand_prix,2023,Austin,1762.393,2,Yellow,False
+2023_united_states_grand_prix,2023,Austin,1765.128,1,AllClear,False
+2023_united_states_grand_prix,2023,Austin,9527.911,2,Yellow,True
+2023_united_states_grand_prix,2023,Austin,9529.551,1,AllClear,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,0.0,1,AllClear,False
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3458.172,2,Yellow,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3463.506,1,AllClear,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3508.274,2,Yellow,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3546.54,6,VSCDeployed,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3653.361,7,VSCEnding,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,3663.708,1,AllClear,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,6154.999,2,Yellow,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,6158.5,1,AllClear,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,6159.958,2,Yellow,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,6166.076,1,AllClear,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,8528.652,2,Yellow,True
+2024_abu_dhabi_grand_prix,2024,Yas Marina Circuit,8554.092,1,AllClear,True
+2024_australian_grand_prix,2024,Melbourne,0.0,1,AllClear,False
+2024_australian_grand_prix,2024,Melbourne,13.56,2,Yellow,False
+2024_australian_grand_prix,2024,Melbourne,352.01,1,AllClear,False
+2024_australian_grand_prix,2024,Melbourne,4884.717,2,Yellow,True
+2024_australian_grand_prix,2024,Melbourne,4901.517,6,VSCDeployed,True
+2024_australian_grand_prix,2024,Melbourne,4965.787,7,VSCEnding,True
+2024_australian_grand_prix,2024,Melbourne,4980.69,1,AllClear,True
+2024_australian_grand_prix,2024,Melbourne,8228.699,2,Yellow,True
+2024_australian_grand_prix,2024,Melbourne,8239.578,6,VSCDeployed,True
+2024_austrian_grand_prix,2024,Spielberg,581.493,1,AllClear,False
+2024_austrian_grand_prix,2024,Spielberg,7827.621,2,Yellow,True
+2024_austrian_grand_prix,2024,Spielberg,7831.114,1,AllClear,True
+2024_austrian_grand_prix,2024,Spielberg,7972.483,6,VSCDeployed,True
+2024_austrian_grand_prix,2024,Spielberg,8018.25,7,VSCEnding,True
+2024_austrian_grand_prix,2024,Spielberg,8030.429,1,AllClear,True
+2024_azerbaijan_grand_prix,2024,Baku,819.841,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,819.841,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,1147.406,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,1153.571,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,1627.476,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,1631.287,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,1635.331,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,1639.546,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,3254.046,2,Yellow,False
+2024_azerbaijan_grand_prix,2024,Baku,3256.527,1,AllClear,False
+2024_azerbaijan_grand_prix,2024,Baku,7269.639,2,Yellow,True
+2024_azerbaijan_grand_prix,2024,Baku,7274.191,1,AllClear,True
+2024_azerbaijan_grand_prix,2024,Baku,8725.496,2,Yellow,True
+2024_azerbaijan_grand_prix,2024,Baku,8802.569,6,VSCDeployed,True
+2024_bahrain_grand_prix,2024,Sakhir,606.01,1,AllClear,False
+2024_bahrain_grand_prix,2024,Sakhir,3616.4,2,Yellow,True
+2024_bahrain_grand_prix,2024,Sakhir,3620.89,1,AllClear,True
+2024_bahrain_grand_prix,2024,Sakhir,3646.461,2,Yellow,True
+2024_bahrain_grand_prix,2024,Sakhir,3653.481,1,AllClear,True
+2024_bahrain_grand_prix,2024,Sakhir,4524.819,2,Yellow,True
+2024_bahrain_grand_prix,2024,Sakhir,4575.962,1,AllClear,True
+2024_belgian_grand_prix,2024,Spa-Francorchamps,0.0,2,Yellow,False
+2024_belgian_grand_prix,2024,Spa-Francorchamps,225.413,1,AllClear,False
+2024_belgian_grand_prix,2024,Spa-Francorchamps,4938.736,2,Yellow,True
+2024_belgian_grand_prix,2024,Spa-Francorchamps,4940.2,1,AllClear,True
+2024_british_grand_prix,2024,Silverstone,387.196,1,AllClear,False
+2024_canadian_grand_prix,2024,Montreal,0.0,1,AllClear,False
+2024_canadian_grand_prix,2024,Montreal,270.268,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,272.269,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,799.675,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,820.888,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,2435.477,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,2480.356,4,SCDeployed,True
+2024_canadian_grand_prix,2024,Montreal,2999.274,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,3005.548,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,3014.904,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,4051.649,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,4055.151,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,4718.469,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,4721.982,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,4985.534,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,4992.173,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,5063.842,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,5093.375,4,SCDeployed,True
+2024_canadian_grand_prix,2024,Montreal,5640.072,1,AllClear,True
+2024_canadian_grand_prix,2024,Montreal,6280.368,2,Yellow,True
+2024_canadian_grand_prix,2024,Montreal,6304.574,1,AllClear,True
+2024_chinese_grand_prix,2024,Shanghai,0.0,2,Yellow,False
+2024_chinese_grand_prix,2024,Shanghai,223.861,1,AllClear,False
+2024_chinese_grand_prix,2024,Shanghai,5361.06,2,Yellow,True
+2024_chinese_grand_prix,2024,Shanghai,5457.31,6,VSCDeployed,True
+2024_chinese_grand_prix,2024,Shanghai,5702.945,4,SCDeployed,True
+2024_chinese_grand_prix,2024,Shanghai,6166.489,1,AllClear,True
+2024_chinese_grand_prix,2024,Shanghai,6248.986,2,Yellow,True
+2024_chinese_grand_prix,2024,Shanghai,6283.584,4,SCDeployed,True
+2024_chinese_grand_prix,2024,Shanghai,6869.62,1,AllClear,True
+2024_dutch_grand_prix,2024,Zandvoort,0.0,1,AllClear,False
+2024_dutch_grand_prix,2024,Zandvoort,881.553,2,Yellow,False
+2024_dutch_grand_prix,2024,Zandvoort,1448.672,1,AllClear,False
+2024_emilia_romagna_grand_prix,2024,Imola,894.798,1,AllClear,False
+2024_emilia_romagna_grand_prix,2024,Imola,1518.219,2,Yellow,False
+2024_emilia_romagna_grand_prix,2024,Imola,1520.767,1,AllClear,False
+2024_emilia_romagna_grand_prix,2024,Imola,1524.863,2,Yellow,False
+2024_emilia_romagna_grand_prix,2024,Imola,1528.047,1,AllClear,False
+2024_emilia_romagna_grand_prix,2024,Imola,1562.94,2,Yellow,False
+2024_emilia_romagna_grand_prix,2024,Imola,1565.527,1,AllClear,False
+2024_hungarian_grand_prix,2024,Hungaroring,391.179,1,AllClear,False
+2024_hungarian_grand_prix,2024,Hungaroring,8550.594,2,Yellow,True
+2024_hungarian_grand_prix,2024,Hungaroring,8554.774,1,AllClear,True
+2024_italian_grand_prix,2024,Monza,792.826,1,AllClear,False
+2024_japanese_grand_prix,2024,Suzuka,130.211,1,AllClear,False
+2024_japanese_grand_prix,2024,Suzuka,3784.009,2,Yellow,True
+2024_japanese_grand_prix,2024,Suzuka,3803.324,5,Red,True
+2024_japanese_grand_prix,2024,Suzuka,4889.956,1,AllClear,True
+2024_japanese_grand_prix,2024,Suzuka,9524.466,2,Yellow,True
+2024_japanese_grand_prix,2024,Suzuka,9566.728,1,AllClear,True
+2024_las_vegas_grand_prix,2024,Las Vegas,0.0,2,Yellow,False
+2024_las_vegas_grand_prix,2024,Las Vegas,283.802,1,AllClear,False
+2024_las_vegas_grand_prix,2024,Las Vegas,8532.269,2,Yellow,False
+2024_mexico_city_grand_prix,2024,Mexico City,0.0,2,Yellow,False
+2024_mexico_city_grand_prix,2024,Mexico City,22.917,1,AllClear,False
+2024_mexico_city_grand_prix,2024,Mexico City,1411.553,2,Yellow,False
+2024_mexico_city_grand_prix,2024,Mexico City,2367.571,1,AllClear,False
+2024_mexico_city_grand_prix,2024,Mexico City,3380.86,2,Yellow,True
+2024_mexico_city_grand_prix,2024,Mexico City,3418.362,4,SCDeployed,True
+2024_mexico_city_grand_prix,2024,Mexico City,4109.689,1,AllClear,True
+2024_miami_grand_prix,2024,Miami,0.0,1,AllClear,False
+2024_miami_grand_prix,2024,Miami,5416.624,6,VSCDeployed,True
+2024_miami_grand_prix,2024,Miami,5457.133,7,VSCEnding,True
+2024_miami_grand_prix,2024,Miami,5468.221,1,AllClear,True
+2024_miami_grand_prix,2024,Miami,5939.677,2,Yellow,True
+2024_miami_grand_prix,2024,Miami,5965.207,4,SCDeployed,True
+2024_miami_grand_prix,2024,Miami,6500.615,1,AllClear,True
+2024_monaco_grand_prix,2024,Monte Carlo,48.957,1,AllClear,False
+2024_monaco_grand_prix,2024,Monte Carlo,1380.042,2,Yellow,False
+2024_monaco_grand_prix,2024,Monte Carlo,1408.942,1,AllClear,False
+2024_monaco_grand_prix,2024,Monte Carlo,2041.046,2,Yellow,False
+2024_monaco_grand_prix,2024,Monte Carlo,2095.313,1,AllClear,False
+2024_monaco_grand_prix,2024,Monte Carlo,3330.229,2,Yellow,True
+2024_monaco_grand_prix,2024,Monte Carlo,3362.453,5,Red,True
+2024_monaco_grand_prix,2024,Monte Carlo,5258.765,1,AllClear,True
+2024_monaco_grand_prix,2024,Monte Carlo,5301.354,2,Yellow,True
+2024_monaco_grand_prix,2024,Monte Carlo,5326.158,1,AllClear,True
+2024_monaco_grand_prix,2024,Monte Carlo,5417.702,2,Yellow,True
+2024_monaco_grand_prix,2024,Monte Carlo,5481.633,1,AllClear,True
+2024_monaco_grand_prix,2024,Monte Carlo,5756.551,4,SCDeployed,True
+2024_monaco_grand_prix,2024,Monte Carlo,5865.833,1,AllClear,True
+2024_monaco_grand_prix,2024,Monte Carlo,9926.441,2,Yellow,True
+2024_monaco_grand_prix,2024,Monte Carlo,9931.016,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,337.763,1,AllClear,False
+2024_qatar_grand_prix,2024,Lusail,3307.112,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,3349.928,4,SCDeployed,True
+2024_qatar_grand_prix,2024,Lusail,3807.53,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,3852.481,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,3859.563,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,5974.892,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,5981.487,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,5982.909,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,5985.014,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,5986.486,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,5989.144,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,5990.486,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,5993.42,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,5994.499,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,5994.956,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,6468.919,4,SCDeployed,True
+2024_qatar_grand_prix,2024,Lusail,7104.733,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,7156.11,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,7160.165,1,AllClear,True
+2024_qatar_grand_prix,2024,Lusail,7166.82,2,Yellow,True
+2024_qatar_grand_prix,2024,Lusail,7181.027,6,VSCDeployed,True
+2024_qatar_grand_prix,2024,Lusail,7200.846,4,SCDeployed,True
+2024_qatar_grand_prix,2024,Lusail,7484.681,1,AllClear,True
+2024_saudi_arabian_grand_prix,2024,Jeddah,0.0,2,Yellow,False
+2024_saudi_arabian_grand_prix,2024,Jeddah,525.692,1,AllClear,False
+2024_saudi_arabian_grand_prix,2024,Jeddah,4155.917,2,Yellow,True
+2024_saudi_arabian_grand_prix,2024,Jeddah,4189.924,4,SCDeployed,True
+2024_saudi_arabian_grand_prix,2024,Jeddah,4595.527,1,AllClear,True
+2024_singapore_grand_prix,2024,Singapore,0.0,2,Yellow,False
+2024_singapore_grand_prix,2024,Singapore,3.251,1,AllClear,False
+2024_singapore_grand_prix,2024,Singapore,9.253,2,Yellow,False
+2024_singapore_grand_prix,2024,Singapore,25.453,1,AllClear,False
+2024_spanish_grand_prix,2024,Catalunya,0.0,2,Yellow,False
+2024_spanish_grand_prix,2024,Catalunya,600.895,1,AllClear,False
+2024_s_o_paulo_grand_prix,2024,Interlagos,0.0,1,AllClear,False
+2024_s_o_paulo_grand_prix,2024,Interlagos,3178.758,2,Yellow,False
+2024_s_o_paulo_grand_prix,2024,Interlagos,3512.359,1,AllClear,False
+2024_s_o_paulo_grand_prix,2024,Interlagos,4390.258,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,4399.484,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,4645.352,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,4648.803,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,5257.971,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,5268.625,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6465.888,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6469.81,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6578.987,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6618.848,6,VSCDeployed,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6707.994,7,VSCEnding,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6721.71,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,6890.2,4,SCDeployed,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,7159.333,5,Red,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,8592.325,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,8780.605,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,8798.296,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9040.572,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9058.358,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9175.981,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9184.122,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9308.379,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9312.045,4,SCDeployed,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9686.301,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9794.9,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,9816.771,1,AllClear,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,10467.095,2,Yellow,True
+2024_s_o_paulo_grand_prix,2024,Interlagos,10472.696,1,AllClear,True
+2024_united_states_grand_prix,2024,Austin,0.0,2,Yellow,False
+2024_united_states_grand_prix,2024,Austin,538.393,1,AllClear,False
+2024_united_states_grand_prix,2024,Austin,3447.032,2,Yellow,True
+2024_united_states_grand_prix,2024,Austin,3458.513,1,AllClear,True
+2024_united_states_grand_prix,2024,Austin,3635.112,2,Yellow,True
+2024_united_states_grand_prix,2024,Austin,3688.409,4,SCDeployed,True
+2024_united_states_grand_prix,2024,Austin,4060.524,1,AllClear,True
+2024_united_states_grand_prix,2024,Austin,4502.847,2,Yellow,True
+2024_united_states_grand_prix,2024,Austin,4507.47,1,AllClear,True
+2024_united_states_grand_prix,2024,Austin,7649.886,2,Yellow,True
+2024_united_states_grand_prix,2024,Austin,7658.51,1,AllClear,True
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,0.0,1,AllClear,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,62.202,2,Yellow,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,104.386,1,AllClear,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,345.128,2,Yellow,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,376.112,1,AllClear,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,2799.231,2,Yellow,False
+2025_abu_dhabi_grand_prix,2025,Yas Marina Circuit,2812.088,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,24.491,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,1060.825,2,Yellow,False
+2025_australian_grand_prix,2025,Melbourne,1065.814,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,2060.843,2,Yellow,False
+2025_australian_grand_prix,2025,Melbourne,2154.306,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,2497.243,2,Yellow,False
+2025_australian_grand_prix,2025,Melbourne,2544.684,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,3216.416,2,Yellow,False
+2025_australian_grand_prix,2025,Melbourne,3474.535,1,AllClear,False
+2025_australian_grand_prix,2025,Melbourne,4325.12,2,Yellow,True
+2025_australian_grand_prix,2025,Melbourne,4328.954,4,SCDeployed,True
+2025_australian_grand_prix,2025,Melbourne,5270.163,1,AllClear,True
+2025_australian_grand_prix,2025,Melbourne,7646.655,2,Yellow,True
+2025_australian_grand_prix,2025,Melbourne,7667.268,4,SCDeployed,True
+2025_australian_grand_prix,2025,Melbourne,8702.727,1,AllClear,True
+2025_australian_grand_prix,2025,Melbourne,8965.516,2,Yellow,True
+2025_australian_grand_prix,2025,Melbourne,9051.142,1,AllClear,True
+2025_australian_grand_prix,2025,Melbourne,9194.868,2,Yellow,True
+2025_australian_grand_prix,2025,Melbourne,9223.734,4,SCDeployed,True
+2025_australian_grand_prix,2025,Melbourne,9835.069,1,AllClear,True
+2025_austrian_grand_prix,2025,Spielberg,0.0,1,AllClear,False
+2025_austrian_grand_prix,2025,Spielberg,812.755,2,Yellow,False
+2025_austrian_grand_prix,2025,Spielberg,822.942,1,AllClear,False
+2025_austrian_grand_prix,2025,Spielberg,825.567,2,Yellow,False
+2025_austrian_grand_prix,2025,Spielberg,832.255,1,AllClear,False
+2025_austrian_grand_prix,2025,Spielberg,3277.953,2,Yellow,False
+2025_austrian_grand_prix,2025,Spielberg,3288.254,1,AllClear,False
+2025_austrian_grand_prix,2025,Spielberg,4296.126,2,Yellow,True
+2025_austrian_grand_prix,2025,Spielberg,4322.849,4,SCDeployed,True
+2025_austrian_grand_prix,2025,Spielberg,4569.488,1,AllClear,True
+2025_austrian_grand_prix,2025,Spielberg,6509.248,2,Yellow,True
+2025_austrian_grand_prix,2025,Spielberg,6512.967,1,AllClear,True
+2025_austrian_grand_prix,2025,Spielberg,9502.527,2,Yellow,False
+2025_austrian_grand_prix,2025,Spielberg,9679.506,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,0.0,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,239.854,2,Yellow,False
+2025_azerbaijan_grand_prix,2025,Baku,257.862,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,1441.889,2,Yellow,False
+2025_azerbaijan_grand_prix,2025,Baku,1911.697,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,2458.51,2,Yellow,False
+2025_azerbaijan_grand_prix,2025,Baku,2541.09,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,2543.094,2,Yellow,False
+2025_azerbaijan_grand_prix,2025,Baku,2571.608,1,AllClear,False
+2025_azerbaijan_grand_prix,2025,Baku,3501.318,2,Yellow,True
+2025_azerbaijan_grand_prix,2025,Baku,3530.517,4,SCDeployed,True
+2025_azerbaijan_grand_prix,2025,Baku,4050.553,1,AllClear,True
+2025_azerbaijan_grand_prix,2025,Baku,4404.493,2,Yellow,True
+2025_azerbaijan_grand_prix,2025,Baku,4406.013,1,AllClear,True
+2025_azerbaijan_grand_prix,2025,Baku,5462.791,2,Yellow,True
+2025_azerbaijan_grand_prix,2025,Baku,5472.819,1,AllClear,True
+2025_azerbaijan_grand_prix,2025,Baku,5583.83,2,Yellow,True
+2025_azerbaijan_grand_prix,2025,Baku,5593.805,1,AllClear,True
+2025_azerbaijan_grand_prix,2025,Baku,9315.387,2,Yellow,False
+2025_azerbaijan_grand_prix,2025,Baku,9332.892,1,AllClear,False
+2025_bahrain_grand_prix,2025,Sakhir,0.0,1,AllClear,False
+2025_bahrain_grand_prix,2025,Sakhir,6475.16,4,SCDeployed,True
+2025_bahrain_grand_prix,2025,Sakhir,6940.811,1,AllClear,True
+2025_belgian_grand_prix,2025,Spa-Francorchamps,0.0,2,Yellow,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,202.262,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,307.967,2,Yellow,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,393.358,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,3390.244,5,Red,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6562.639,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6617.767,2,Yellow,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6648.524,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6649.447,2,Yellow,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6657.658,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,6666.322,2,Yellow,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,7732.652,1,AllClear,False
+2025_belgian_grand_prix,2025,Spa-Francorchamps,8182.768,4,SCDeployed,True
+2025_belgian_grand_prix,2025,Spa-Francorchamps,8765.268,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,0.0,2,Yellow,False
+2025_british_grand_prix,2025,Silverstone,390.062,1,AllClear,False
+2025_british_grand_prix,2025,Silverstone,1422.51,2,Yellow,False
+2025_british_grand_prix,2025,Silverstone,2590.428,1,AllClear,False
+2025_british_grand_prix,2025,Silverstone,3402.108,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,3418.107,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,3422.7,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,3487.014,6,VSCDeployed,True
+2025_british_grand_prix,2025,Silverstone,3757.206,7,VSCEnding,True
+2025_british_grand_prix,2025,Silverstone,3770.16,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,3802.008,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,3821.088,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,3895.334,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,3958.175,6,VSCDeployed,True
+2025_british_grand_prix,2025,Silverstone,4162.963,7,VSCEnding,True
+2025_british_grand_prix,2025,Silverstone,4176.809,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,4878.098,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,4880.598,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,4893.748,4,SCDeployed,True
+2025_british_grand_prix,2025,Silverstone,5491.469,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,5600.525,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,5614.741,4,SCDeployed,True
+2025_british_grand_prix,2025,Silverstone,6107.464,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,6177.697,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,6180.324,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,7995.635,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,8005.454,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,8307.504,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,8309.505,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,8380.697,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,8390.537,1,AllClear,True
+2025_british_grand_prix,2025,Silverstone,8430.581,2,Yellow,True
+2025_british_grand_prix,2025,Silverstone,8441.958,1,AllClear,True
+2025_canadian_grand_prix,2025,Montreal,0.0,1,AllClear,False
+2025_canadian_grand_prix,2025,Montreal,388.909,2,Yellow,False
+2025_canadian_grand_prix,2025,Montreal,389.909,1,AllClear,False
+2025_canadian_grand_prix,2025,Montreal,391.394,2,Yellow,False
+2025_canadian_grand_prix,2025,Montreal,392.909,1,AllClear,False
+2025_canadian_grand_prix,2025,Montreal,7158.892,2,Yellow,True
+2025_canadian_grand_prix,2025,Montreal,7176.095,1,AllClear,True
+2025_canadian_grand_prix,2025,Montreal,8519.6,2,Yellow,True
+2025_canadian_grand_prix,2025,Montreal,8547.115,4,SCDeployed,True
+2025_canadian_grand_prix,2025,Montreal,9279.834,1,AllClear,False
+2025_chinese_grand_prix,2025,Shanghai,0.0,2,Yellow,False
+2025_chinese_grand_prix,2025,Shanghai,264.487,1,AllClear,False
+2025_chinese_grand_prix,2025,Shanghai,1683.697,2,Yellow,False
+2025_chinese_grand_prix,2025,Shanghai,1823.766,1,AllClear,False
+2025_chinese_grand_prix,2025,Shanghai,3594.203,2,Yellow,True
+2025_chinese_grand_prix,2025,Shanghai,3606.116,1,AllClear,True
+2025_chinese_grand_prix,2025,Shanghai,3607.114,2,Yellow,True
+2025_chinese_grand_prix,2025,Shanghai,3610.638,1,AllClear,True
+2025_chinese_grand_prix,2025,Shanghai,3613.33,2,Yellow,True
+2025_chinese_grand_prix,2025,Shanghai,3615.411,1,AllClear,True
+2025_chinese_grand_prix,2025,Shanghai,3744.512,2,Yellow,True
+2025_chinese_grand_prix,2025,Shanghai,3770.712,1,AllClear,True
+2025_chinese_grand_prix,2025,Shanghai,4107.286,2,Yellow,True
+2025_chinese_grand_prix,2025,Shanghai,4113.507,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,0.0,1,AllClear,False
+2025_dutch_grand_prix,2025,Zandvoort,111.509,2,Yellow,False
+2025_dutch_grand_prix,2025,Zandvoort,130.275,1,AllClear,False
+2025_dutch_grand_prix,2025,Zandvoort,503.726,2,Yellow,False
+2025_dutch_grand_prix,2025,Zandvoort,2669.238,1,AllClear,False
+2025_dutch_grand_prix,2025,Zandvoort,5099.711,2,Yellow,True
+2025_dutch_grand_prix,2025,Zandvoort,5115.021,4,SCDeployed,True
+2025_dutch_grand_prix,2025,Zandvoort,5500.313,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,5867.801,6,VSCDeployed,True
+2025_dutch_grand_prix,2025,Zandvoort,5937.644,7,VSCEnding,True
+2025_dutch_grand_prix,2025,Zandvoort,5950.44,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,6151.359,2,Yellow,True
+2025_dutch_grand_prix,2025,Zandvoort,6166.459,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,7524.431,2,Yellow,True
+2025_dutch_grand_prix,2025,Zandvoort,7531.753,4,SCDeployed,True
+2025_dutch_grand_prix,2025,Zandvoort,8044.089,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,8604.862,2,Yellow,True
+2025_dutch_grand_prix,2025,Zandvoort,8620.609,4,SCDeployed,True
+2025_dutch_grand_prix,2025,Zandvoort,9001.136,1,AllClear,True
+2025_dutch_grand_prix,2025,Zandvoort,9527.095,2,Yellow,False
+2025_emilia_romagna_grand_prix,2025,Imola,0.0,1,AllClear,False
+2025_emilia_romagna_grand_prix,2025,Imola,5677.627,2,Yellow,True
+2025_emilia_romagna_grand_prix,2025,Imola,5700.471,6,VSCDeployed,True
+2025_emilia_romagna_grand_prix,2025,Imola,5908.757,7,VSCEnding,True
+2025_emilia_romagna_grand_prix,2025,Imola,5920.212,1,AllClear,True
+2025_emilia_romagna_grand_prix,2025,Imola,7113.346,2,Yellow,True
+2025_emilia_romagna_grand_prix,2025,Imola,7132.94,4,SCDeployed,True
+2025_emilia_romagna_grand_prix,2025,Imola,8048.275,1,AllClear,True
+2025_hungarian_grand_prix,2025,Hungaroring,0.0,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,90.044,1,AllClear,False
+2025_hungarian_grand_prix,2025,Hungaroring,95.044,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,154.547,1,AllClear,False
+2025_hungarian_grand_prix,2025,Hungaroring,158.047,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,177.804,1,AllClear,False
+2025_hungarian_grand_prix,2025,Hungaroring,223.523,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,633.222,1,AllClear,False
+2025_hungarian_grand_prix,2025,Hungaroring,1579.321,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,1630.209,1,AllClear,False
+2025_hungarian_grand_prix,2025,Hungaroring,2522.772,2,Yellow,False
+2025_hungarian_grand_prix,2025,Hungaroring,2547.92,1,AllClear,False
+2025_italian_grand_prix,2025,Monza,0.0,2,Yellow,False
+2025_italian_grand_prix,2025,Monza,265.233,1,AllClear,False
+2025_italian_grand_prix,2025,Monza,1499.126,2,Yellow,False
+2025_italian_grand_prix,2025,Monza,2003.394,1,AllClear,False
+2025_italian_grand_prix,2025,Monza,6813.012,2,Yellow,True
+2025_italian_grand_prix,2025,Monza,6824.95,1,AllClear,True
+2025_japanese_grand_prix,2025,Suzuka,0.0,1,AllClear,False
+2025_las_vegas_grand_prix,2025,Las Vegas,0.0,1,AllClear,False
+2025_las_vegas_grand_prix,2025,Las Vegas,178.728,2,Yellow,False
+2025_las_vegas_grand_prix,2025,Las Vegas,470.117,1,AllClear,False
+2025_las_vegas_grand_prix,2025,Las Vegas,1554.532,2,Yellow,False
+2025_las_vegas_grand_prix,2025,Las Vegas,1661.743,1,AllClear,False
+2025_las_vegas_grand_prix,2025,Las Vegas,3474.644,2,Yellow,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3487.113,1,AllClear,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3546.7,2,Yellow,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3564.745,1,AllClear,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3573.457,2,Yellow,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3641.129,6,VSCDeployed,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3806.725,7,VSCEnding,True
+2025_las_vegas_grand_prix,2025,Las Vegas,3819.511,1,AllClear,True
+2025_las_vegas_grand_prix,2025,Las Vegas,4992.954,6,VSCDeployed,True
+2025_las_vegas_grand_prix,2025,Las Vegas,5056.31,7,VSCEnding,True
+2025_las_vegas_grand_prix,2025,Las Vegas,5069.67,1,AllClear,True
+2025_mexico_city_grand_prix,2025,Mexico City,0.0,1,AllClear,False
+2025_mexico_city_grand_prix,2025,Mexico City,3639.516,2,Yellow,True
+2025_mexico_city_grand_prix,2025,Mexico City,3671.438,1,AllClear,True
+2025_mexico_city_grand_prix,2025,Mexico City,3881.755,2,Yellow,True
+2025_mexico_city_grand_prix,2025,Mexico City,3884.818,1,AllClear,True
+2025_mexico_city_grand_prix,2025,Mexico City,9125.543,2,Yellow,True
+2025_mexico_city_grand_prix,2025,Mexico City,9187.478,6,VSCDeployed,True
+2025_mexico_city_grand_prix,2025,Mexico City,9275.729,7,VSCEnding,True
+2025_mexico_city_grand_prix,2025,Mexico City,9287.646,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,0.0,2,Yellow,False
+2025_miami_grand_prix,2025,Miami,571.034,1,AllClear,False
+2025_miami_grand_prix,2025,Miami,1479.95,2,Yellow,False
+2025_miami_grand_prix,2025,Miami,1520.127,1,AllClear,False
+2025_miami_grand_prix,2025,Miami,1523.138,2,Yellow,False
+2025_miami_grand_prix,2025,Miami,2304.94,1,AllClear,False
+2025_miami_grand_prix,2025,Miami,3449.271,2,Yellow,True
+2025_miami_grand_prix,2025,Miami,3456.935,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,3461.471,2,Yellow,True
+2025_miami_grand_prix,2025,Miami,3466.655,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,3478.833,2,Yellow,True
+2025_miami_grand_prix,2025,Miami,3524.838,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,3573.272,2,Yellow,True
+2025_miami_grand_prix,2025,Miami,3576.613,6,VSCDeployed,True
+2025_miami_grand_prix,2025,Miami,3748.176,7,VSCEnding,True
+2025_miami_grand_prix,2025,Miami,3761.221,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,6098.098,6,VSCDeployed,True
+2025_miami_grand_prix,2025,Miami,6224.835,7,VSCEnding,True
+2025_miami_grand_prix,2025,Miami,6238.162,1,AllClear,True
+2025_miami_grand_prix,2025,Miami,6521.954,6,VSCDeployed,True
+2025_miami_grand_prix,2025,Miami,6604.478,7,VSCEnding,True
+2025_miami_grand_prix,2025,Miami,6616.929,1,AllClear,True
+2025_monaco_grand_prix,2025,Monte Carlo,0.0,1,AllClear,False
+2025_monaco_grand_prix,2025,Monte Carlo,1466.032,2,Yellow,False
+2025_monaco_grand_prix,2025,Monte Carlo,1475.108,1,AllClear,False
+2025_monaco_grand_prix,2025,Monte Carlo,3420.403,2,Yellow,True
+2025_monaco_grand_prix,2025,Monte Carlo,3438.05,1,AllClear,True
+2025_monaco_grand_prix,2025,Monte Carlo,3462.459,6,VSCDeployed,True
+2025_monaco_grand_prix,2025,Monte Carlo,3734.891,7,VSCEnding,True
+2025_monaco_grand_prix,2025,Monte Carlo,3747.658,1,AllClear,True
+2025_monaco_grand_prix,2025,Monte Carlo,4075.851,2,Yellow,True
+2025_monaco_grand_prix,2025,Monte Carlo,4298.677,1,AllClear,True
+2025_monaco_grand_prix,2025,Monte Carlo,6354.608,2,Yellow,True
+2025_monaco_grand_prix,2025,Monte Carlo,6361.311,1,AllClear,True
+2025_qatar_grand_prix,2025,Lusail,0.0,1,AllClear,False
+2025_qatar_grand_prix,2025,Lusail,4079.807,2,Yellow,True
+2025_qatar_grand_prix,2025,Lusail,4096.036,4,SCDeployed,True
+2025_qatar_grand_prix,2025,Lusail,4563.334,1,AllClear,True
+2025_saudi_arabian_grand_prix,2025,Jeddah,8.569,1,AllClear,False
+2025_saudi_arabian_grand_prix,2025,Jeddah,3446.539,2,Yellow,True
+2025_saudi_arabian_grand_prix,2025,Jeddah,3483.483,4,SCDeployed,True
+2025_saudi_arabian_grand_prix,2025,Jeddah,3847.987,1,AllClear,True
+2025_singapore_grand_prix,2025,Singapore,2.064,2,Yellow,False
+2025_singapore_grand_prix,2025,Singapore,293.525,1,AllClear,False
+2025_singapore_grand_prix,2025,Singapore,414.637,2,Yellow,False
+2025_singapore_grand_prix,2025,Singapore,443.523,1,AllClear,False
+2025_singapore_grand_prix,2025,Singapore,485.545,2,Yellow,False
+2025_singapore_grand_prix,2025,Singapore,500.733,1,AllClear,False
+2025_singapore_grand_prix,2025,Singapore,805.834,2,Yellow,False
+2025_singapore_grand_prix,2025,Singapore,815.144,1,AllClear,False
+2025_singapore_grand_prix,2025,Singapore,1876.427,2,Yellow,False
+2025_singapore_grand_prix,2025,Singapore,2065.885,1,AllClear,False
+2025_singapore_grand_prix,2025,Singapore,3964.422,2,Yellow,True
+2025_singapore_grand_prix,2025,Singapore,3982.255,1,AllClear,True
+2025_singapore_grand_prix,2025,Singapore,7613.749,2,Yellow,True
+2025_singapore_grand_prix,2025,Singapore,7623.301,1,AllClear,True
+2025_spanish_grand_prix,2025,Catalunya,0.0,2,Yellow,False
+2025_spanish_grand_prix,2025,Catalunya,263.616,1,AllClear,False
+2025_spanish_grand_prix,2025,Catalunya,277.623,2,Yellow,False
+2025_spanish_grand_prix,2025,Catalunya,281.932,1,AllClear,False
+2025_spanish_grand_prix,2025,Catalunya,417.821,2,Yellow,False
+2025_spanish_grand_prix,2025,Catalunya,458.85,1,AllClear,False
+2025_spanish_grand_prix,2025,Catalunya,590.327,2,Yellow,False
+2025_spanish_grand_prix,2025,Catalunya,712.805,1,AllClear,False
+2025_spanish_grand_prix,2025,Catalunya,7962.315,2,Yellow,True
+2025_spanish_grand_prix,2025,Catalunya,7977.105,4,SCDeployed,True
+2025_spanish_grand_prix,2025,Catalunya,8657.036,1,AllClear,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,0.0,1,AllClear,False
+2025_s_o_paulo_grand_prix,2025,Interlagos,2792.143,2,Yellow,False
+2025_s_o_paulo_grand_prix,2025,Interlagos,2795.717,1,AllClear,False
+2025_s_o_paulo_grand_prix,2025,Interlagos,3476.247,2,Yellow,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,3518.234,4,SCDeployed,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,3922.922,1,AllClear,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,3979.217,2,Yellow,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,4032.049,6,VSCDeployed,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,4206.866,7,VSCEnding,True
+2025_s_o_paulo_grand_prix,2025,Interlagos,4219.151,1,AllClear,True
+2025_united_states_grand_prix,2025,Austin,0.0,1,AllClear,False
+2025_united_states_grand_prix,2025,Austin,458.581,2,Yellow,False
+2025_united_states_grand_prix,2025,Austin,478.436,1,AllClear,False
+2025_united_states_grand_prix,2025,Austin,531.745,2,Yellow,False
+2025_united_states_grand_prix,2025,Austin,554.062,1,AllClear,False
+2025_united_states_grand_prix,2025,Austin,1462.385,2,Yellow,False
+2025_united_states_grand_prix,2025,Austin,1483.27,1,AllClear,False
+2025_united_states_grand_prix,2025,Austin,1548.43,2,Yellow,False
+2025_united_states_grand_prix,2025,Austin,2050.741,1,AllClear,False
+2025_united_states_grand_prix,2025,Austin,3479.804,2,Yellow,True
+2025_united_states_grand_prix,2025,Austin,3488.476,1,AllClear,True
+2025_united_states_grand_prix,2025,Austin,3994.483,2,Yellow,True
+2025_united_states_grand_prix,2025,Austin,4023.394,1,AllClear,True
+2025_united_states_grand_prix,2025,Austin,4024.956,2,Yellow,True
+2025_united_states_grand_prix,2025,Austin,4059.687,6,VSCDeployed,True
+2025_united_states_grand_prix,2025,Austin,4259.989,7,VSCEnding,True
+2025_united_states_grand_prix,2025,Austin,4272.616,1,AllClear,True
+2025_united_states_grand_prix,2025,Austin,6888.902,2,Yellow,True
+2025_united_states_grand_prix,2025,Austin,6898.675,1,AllClear,True
