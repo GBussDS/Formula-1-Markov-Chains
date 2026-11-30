@@ -33,3 +33,21 @@ print(laps[["Driver", "LapNumber", "LapTime", "Compound", "TyreLife", "Stint", "
 - **Clima (`session.weather_data`)**: temperatura do ar e da pista, umidade, vento e ocorrência de chuva ao longo da corrida.
 - **Eventos de corrida (`session.race_control_messages`)**: mensagens oficiais da direção de prova (Safety Car, bandeiras, incidentes e punições).
 - **Telemetria (`lap.get_telemetry()`)**: séries de alta frequência por volta com velocidade, aceleração, freio, marcha e DRS (opcional para análises mais detalhadas).
+
+## Como rodar o modelo
+
+O modelo lê diretamente a base local tratada em `data/driver_laps_2018_2025.parquet` (gerada por `src/ingest_and_clean.py`), sem precisar baixar os dados da API novamente.
+
+1. Instale as dependências:
+
+```bash
+py -m pip install --user -r requirements.txt
+```
+
+2. Execute o script da Cadeia de Markov:
+
+```bash
+py markov_pitstop.py
+```
+
+O script compara duas pistas contrastantes (**Sakhir/Bahrein** vs. **Monza/Itália**, corridas secas de 2018–2025), exibindo no terminal a matriz de transição $P$, a distribuição estacionária $\pi$, o tempo esperado até o próximo pit stop ($N = (I - Q)^{-1}$), a comparação de estratégias (Real, Agressiva e Conservadora) e a simulação de Monte Carlo, além de salvar os 3 gráficos comparativos na pasta `graficos/`.
