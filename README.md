@@ -51,3 +51,11 @@ py markov_pitstop.py
 ```
 
 O script compara duas pistas contrastantes (**Sakhir/Bahrein** vs. **Monza/Itália**, corridas secas de 2018–2025), exibindo no terminal a matriz de transição $P$, a distribuição estacionária $\pi$, o tempo esperado até o próximo pit stop ($N = (I - Q)^{-1}$), a comparação de estratégias (Real, Agressiva e Conservadora) e a simulação de Monte Carlo, além de salvar os 3 gráficos comparativos na pasta `graficos/`.
+
+### Estimação dos parâmetros do MDP
+
+```bash
+py src/estimate_mdp_params.py
+```
+
+Lê `data/driver_laps_2018_2025.parquet`, `data/race_level_laps_2018_2025.csv` e `data/races_metadata.csv` (não precisa de `fastf1` nem de internet) e imprime: (1) a cadeia de Markov de Safety Car/VSC com testes de ordem e homogeneidade, (2) a perda de tempo no pit stop em bandeira verde vs. SC/VSC, (3) a degradação do pneu por composto (com efeitos fixos por stint) e (4) um relatório de anomalias dos dados.
