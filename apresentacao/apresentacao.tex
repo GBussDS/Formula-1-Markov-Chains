@@ -19,91 +19,148 @@
 
 \begin{document}
 
-% Slide 1: Capa
+% ==============================================================================
+% SLIDE 1: CAPA
+% ==============================================================================
 \begin{frame}
   \titlepage
 \end{frame}
 
-% Slide 2: Problema e Motivação
-\begin{frame}{Problema e Motivação}
-  \begin{block}{O dilema sequencial sob incerteza de pista}
-    Parar nos boxes custa $\approx \mathbf{24\text{--}26\text{ s}}$ em bandeira verde, mas cai para $\approx \mathbf{13\text{ s}}$ sob \textbf{Safety Car / VSC} — enquanto permanecer na pista acumula desgaste contínuo dos pneus.
+% ==============================================================================
+% SLIDE 2: GLOSSÁRIO AMIGÁVEL PARA QUEM NÃO ASSISTE F1
+% ==============================================================================
+\begin{frame}{A Fórmula 1 em 30 Segundos (Termos-Chave)}
+  Antes das equações, quatro conceitos básicos da corrida:
+  \vspace{0.5em}
+  \begin{itemize}
+    \setlength{\itemsep}{0.6em}
+    \item \textbf{Pit Stop:} parada nos boxes para trocar pneus desgastados por novos. Em ritmo normal de corrida, custa \textbf{24 a 26 segundos} perdidos na pista.
+    \item \textbf{Stint:} sequência contínua de voltas que o carro percorre com o \textbf{mesmo jogo de pneus} (da largada até o 1º pit stop, ou entre um pit stop e outro).
+    \item \textbf{Degradação:} a cada volta a borracha se desgasta e o carro fica progressivamente mais lento.
+    \item \textbf{Safety Car (SC / VSC):} carro de segurança (ou limite virtual de velocidade) acionado após acidentes. Todos os carros reduzem muito a velocidade na pista, fazendo o custo relativo do pit stop cair pela metade (\textbf{$\approx 13$ segundos}).
+    \item \textbf{Regra da FIA:} em corridas sem chuva, todo piloto é obrigado a fazer \textbf{pelo menos 1 pit stop}.
+  \end{itemize}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 3: O DILEMA E O ROTEIRO DO TRABALHO
+% ==============================================================================
+\begin{frame}{O Dilema e o Roteiro da Apresentação}
+  \begin{block}{A Pergunta Central}
+    Em que volta um piloto deve parar nos boxes quando o desgaste dos pneus é contínuo, mas a entrada de um \textbf{Safety Car} (que barateia a parada) é aleatória?
+  \end{block}
+  \vspace{0.4em}
+  Para responder com rigor de Processos Estocásticos, seguiremos \textbf{4 etapas}:
+  \vspace{0.3em}
+  \begin{enumerate}
+    \setlength{\itemsep}{0.4em}
+    \item \textbf{Representação do pneu:} por que modelos simples de 4 estados falham e como a \textbf{idade exata do pneu} resolve o problema.
+    \item \textbf{Padrão das paradas:} por que os pit stops acontecem em ``ondas'' periódicas ao longo da corrida (\textbf{Análise Espectral}).
+    \item \textbf{Incerteza da pista:} como modelar e testar estatisticamente o \textbf{Safety Car} usando 173 corridas reais.
+    \item \textbf{Decisão ótima:} como escolher a melhor estratégia combinando desgaste e risco de Safety Car (\textbf{Equação de Bellman}).
+  \end{enumerate}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 4: BASE DE DADOS E PISTAS ESCOLHIDAS
+% ==============================================================================
+\begin{frame}{Base de Dados Real (\texttt{2018--2025})}
+  \begin{itemize}
+    \setlength{\itemsep}{0.6em}
+    \item \textbf{Base completa (\texttt{TracingInsights / FastF1}):} \textbf{173 corridas}, somando \textbf{189.509 voltas-piloto} e \textbf{10.373 voltas de corrida} (140 corridas secas e 33 com chuva/mistas).
+    \item \textbf{Uso dos dados em dois níveis:}
+    \begin{itemize}
+      \setlength{\itemsep}{0.3em}
+      \item \textbf{Todas as 173 corridas:} calibração e testes do processo de \textbf{Safety Car / VSC} (\texttt{10.148} transições entre voltas, excluindo interrupções por Bandeira Vermelha).
+      \item \textbf{Duas pistas extremas (secas, sem Bandeira Vermelha):}
+      \begin{itemize}
+        \item \textbf{Sakhir (Bahrein):} asfalto abrasivo, desgaste alto $\to$ favorece \textbf{2 paradas} (8 corridas, 57 voltas).
+        \item \textbf{Monza (Itália):} asfalto liso, desgaste baixo $\to$ favorece \textbf{1 parada} (7 corridas, 53 voltas).
+      \end{itemize}
+    \end{itemize}
+    \item \textbf{Limpeza dos dados:} o desgaste do pneu é isolado removendo o ganho natural de velocidade à medida que o carro queima combustível ($-0{,}055\text{ s/volta}$).
+  \end{itemize}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 5: INTUIÇÃO — POR QUE 4 ESTADOS FALHAM?
+% ==============================================================================
+\begin{frame}{Primeira Tentativa: Por que Agrupar em 4 Estados Falha?}
+  Uma ideia intuitiva inicial seria simplificar o estado do pneu em apenas 4 faixas:
+  \begin{center}
+    \texttt{Novo (1--8 voltas)} $\;\to\;$ \texttt{Médio (9--16)} $\;\to\;$ \texttt{Desgastado (17--24)} $\;\to\;$ \texttt{Crítico (25+)}
+  \end{center}
+  \vspace{0.4em}
+  \begin{alertblock}{Onde está o erro? (Quebra da Propriedade ``Sem Memória'')}
+    Em uma Cadeia de Markov, a chance de mudar de estado na próxima volta deveria depender \textbf{apenas} de o pneu estar no estado \texttt{Novo} — e não de há quantas voltas ele está lá.
+  \end{alertblock}
+  \vspace{0.4em}
+  \begin{itemize}
+    \setlength{\itemsep}{0.4em}
+    \item Um pneu na \textbf{volta 1} (\texttt{Novo}) tem \textbf{0\% de chance} de virar \texttt{Médio} na próxima volta (ele obrigatoriamente vai para a volta 2).
+    \item Já um pneu na \textbf{volta 8} (\texttt{Novo}) tem \textbf{$\approx 99\%$ de chance} de virar \texttt{Médio} na próxima volta (ele vai para a volta 9, salvo pit precoce).
+    \item Como o futuro depende do tempo já gasto dentro do bloco, \textbf{o modelo de 4 estados não é Markoviano}.
+  \end{itemize}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 6: PROVA FORMAL — TEOREMA DE KEMENY & SNELL (1976)
+% ==============================================================================
+\begin{frame}{Prova Formal: Teorema de Kemeny--Snell (1976)}
+  \begin{block}{O que diz o Teorema (Agregabilidade Forte)}
+    Só podemos agrupar estados detalhados em blocos maiores $\{B_1,\dots,B_m\}$ preservando a propriedade de Markov \textbf{se e somente se} todos os estados dentro de um mesmo bloco $B_I$ tiverem a \textbf{mesma probabilidade} $P(a, B_J)$ de saltar para outro bloco $B_J$.
   \end{block}
   \vspace{0.3em}
-  \begin{itemize}
-    \item \textbf{Restrição regulamentar:} a FIA exige ao menos \textbf{1 pit stop} em corridas secas (uso de dois compostos distintos).
-    \item \textbf{Contraste físico entre pistas:} alta abrasividade (\textbf{Sakhir}) favorece 2 paradas; baixo desgaste (\textbf{Monza}) converge ao piso de 1 parada.
-    \item \textbf{Objetivo do trabalho:} partir da \textbf{Cadeia de Renovação por Idade}, aprofundar sua \textbf{teoria espectral e agregabilidade}, validar o processo de \textbf{Safety Car nas 173 corridas} e resolver a política ótima via \textbf{MDP de Bellman}.
-  \end{itemize}
-\end{frame}
-
-% Slide 3: Base de Dados e Pipeline Completo (2018-2025)
-\begin{frame}{Base de Dados e Pipeline (\texttt{2018--2025})}
-  \begin{itemize}
-    \item \textbf{Ingestão completa} (\texttt{src/ingest\_and\_clean.py}): \textbf{173 corridas} (\texttt{189.509} voltas-piloto; \texttt{10.373} voltas de corrida) do arquivo aberto TracingInsights/FastF1, sendo 140 secas e 33 com chuva/mistas.
-    \item \textbf{Uso integral dos dados em dois níveis:}
-    \begin{itemize}
-      \item \textbf{Todas as 173 corridas:} calibração e testes formais da cadeia de \textbf{Safety Car / VSC} (\texttt{10.148} transições sem Bandeira Vermelha).
-      \item \textbf{Pistas contrastantes (secas, sem bandeira vermelha):} \textbf{Sakhir} (8 corridas, 8.523 voltas-piloto, 57 voltas) e \textbf{Monza} (7 corridas, 6.703 voltas-piloto, 53 voltas).
-    \end{itemize}
-    \item \textbf{Higienização crítica:} idade contada por \texttt{StintLap}, parada identificada por troca real de pneus (\texttt{NextStint > Stint}) e degradação estimada por efeitos fixos intra-stint corrigidos pelo combustível ($-0{,}055\text{ s/volta}$).
-  \end{itemize}
-\end{frame}
-
-% Slide 4: Kemeny-Snell (Upgrade 1)
-\begin{frame}{Agregação de 4 Estados vs.\ Teorema de Kemeny--Snell (1976)}
   \begin{columns}[T]
-    \begin{column}{0.53\textwidth}
-      \begin{block}{Agregabilidade Forte (Kemeny \& Snell, 1976)}
-        Uma partição $\mathcal{B}=\{B_1,\dots,B_m\}$ preserva a propriedade de Markov para toda distribuição inicial \textbf{se e somente se}
-        \[
-          P(a, B_J) = \sum_{b \in B_J} P_{a,b} \quad \text{é constante para todo } a \in B_I.
-        \]
-        Em \texttt{Novo (1--8)}, $P(a,\text{Médio})=0$ para $a \le 7$, mas salta para $1-h(8) \approx 0{,}99$ em $a=8$:
-      \end{block}
-      \vspace{0.2em}
-      \scriptsize
+    \begin{column}{0.49\textwidth}
+      \centering
+      \textbf{Discrepância interna $\Delta_{\max} = \max - \min$}
+      \vspace{0.3em}
+      \footnotesize
       \begin{tabular}{lcc}
         \toprule
-        \textbf{Bloco} ($B_I$) & \textbf{Sakhir} ($\Delta_{\max}$) & \textbf{Monza} ($\Delta_{\max}$) \\
+        \textbf{Bloco ($B_I$)} & \textbf{Sakhir} & \textbf{Monza} \\
         \midrule
-        Novo (1--8)       & $0{,}9877$ & $0{,}9938$ \\
-        Médio (9--16)     & $0{,}9785$ & $0{,}9962$ \\
-        Desgastado (17--24) & $0{,}0551$ & $0{,}9778$ \\
-        Crítico (25+)     & --- ($A_{\max}=23$) & $0{,}0340$ \\
+        Novo (1--8)        & $0{,}9877$ & $0{,}9938$ \\
+        Médio (9--16)      & $0{,}9785$ & $0{,}9962$ \\
+        Desgastado (17--24)& $0{,}0551$ & $0{,}9778$ \\
+        Crítico (25+)      & --- ($A_{\max}=23$) & $0{,}0340$ \\
         \bottomrule
       \end{tabular}
     \end{column}
-    \begin{column}{0.44\textwidth}
-      \begin{alertblock}{Colapso Geométrico em \texttt{Novo (1--8)}}
-        Permanecer em \texttt{Novo} exige exatamente 8 voltas salvo pit precoce:
+    \begin{column}{0.48\textwidth}
+      \begin{alertblock}{Teste contra Tempo Geométrico (\texttt{Novo})}
+        Numa cadeia de 4 estados, o tempo em \texttt{Novo} deveria seguir distribuição Geométrica (apenas \textbf{38,4\%} ficariam 8 voltas):
         \begin{itemize}
-          \item \textbf{Sakhir ($n=479$):} $96{,}0\%$ ficam 8 voltas vs.\ $38{,}4\%$ na Geométrica ($\chi^2 = 672{,}7$, $p = 2{,}6\times 10^{-148}$).
-          \item \textbf{Monza ($n=279$):} $95{,}0\%$ ficam 8 voltas vs.\ $38{,}4\%$ na Geométrica ($\chi^2 = 378{,}2$, $p = 3{,}1\times 10^{-84}$).
+          \item \textbf{Sakhir ($n=479$):} \textbf{96,0\%} ficam 8 voltas ($\chi^2 = 672{,}7$, $p = 2{,}6\times 10^{-148}$).
+          \item \textbf{Monza ($n=279$):} \textbf{95,0\%} ficam 8 voltas ($\chi^2 = 378{,}2$, $p = 3{,}1\times 10^{-84}$).
         \end{itemize}
       \end{alertblock}
-      \vspace{0.2em}
-      \footnotesize
-      $\Rightarrow$ \textbf{Conclusão:} a partição em 4 estados viola fortemente Kemeny--Snell e exige expandir o estado para a \textbf{idade exata $a_t$}.
     \end{column}
   \end{columns}
+  \vspace{0.3em}
+  \centering
+  \small
+  $\Rightarrow$ \textbf{Conclusão:} para manter o rigor Markoviano, o estado precisa ser a \textbf{idade exata do pneu ($a_t$)}.
 \end{frame}
 
-% Slide 5: Formulação Matemática da Cadeia de Renovação
-\begin{frame}{Cadeia de Markov de Renovação por Idade}
-  Seja $X_t = a_t \in \{1, 2, \dots, A_{\max}\}$ a idade do pneu na volta $t$, com taxa empírica de parada $h(a)$:
-  \vspace{0.2em}
+% ==============================================================================
+% SLIDE 7: A SOLUÇÃO — CADEIA DE RENOVAÇÃO POR IDADE
+% ==============================================================================
+\begin{frame}{A Solução: Cadeia de Renovação por Idade do Pneu}
+  Definimos o estado como a \textbf{idade exata do pneu} $X_t = a_t \in \{1, 2, \dots, A_{\max}\}$. Seja $h(a)$ a \textbf{taxa de parada}: a chance de o piloto fazer pit stop exatamente na volta de idade $a$.
+  \vspace{0.4em}
   \[
-    P_{a,\,1} = h(a) \quad (\text{pit stop e pneu novo}), \qquad
-    P_{a,\,\min(a+1,\,A_{\max})} = 1 - h(a) \quad (\text{permanece na pista}).
+    P_{a,\,1} = h(a) \quad (\text{faz pit stop: pneu volta à idade } 1), \qquad
+    P_{a,\,\min(a+1,\,A_{\max})} = 1 - h(a) \quad (\text{segue na pista}).
   \]
-  \vspace{0.1em}
+  \vspace{0.3em}
   \begin{columns}[T]
     \begin{column}{0.48\textwidth}
-      \begin{block}{Distribuição Estacionária ($\pi P = \pi$)}
+      \begin{block}{1. Vida Média do Pneu ($\pi P = \pi$)}
         \begin{itemize}
-          \item $\pi_1$ é a fração estacionária de voltas com troca para pneu novo.
-          \item Pela teoria de renovação:
+          \item A distribuição estacionária $\pi_1$ mede a fração de voltas em que o piloto está com pneu novo (acabou de trocar).
+          \item Pela Teoria de Renovação, a duração média de um stint é simplesmente:
           \[
             \mathbb{E}[\text{stint}] = \frac{1}{\pi_1}.
           \]
@@ -111,175 +168,299 @@
       \end{block}
     \end{column}
     \begin{column}{0.48\textwidth}
-      \begin{block}{Cadeia Absorvente ($N = (I - Q)^{-1}$)}
+      \begin{block}{2. Quantas Voltas Faltam? ($N = (I-Q)^{-1}$)}
         \begin{itemize}
-          \item Retirando os retornos $P_{a,1}$, $Q$ contém apenas $1 - h(a)$.
-          \item A soma da linha $a$ de $N$ fornece as \textbf{voltas esperadas até o próximo pit stop}.
+          \item Se tratarmos o pit stop como um ``estado absorvente'' (retirando $P_{a,1}$), sobra a submatriz $Q$ de permanecer na pista.
+          \item A soma da linha $a$ da matriz fundamental $N = (I-Q)^{-1}$ dá exatamente as \textbf{voltas esperadas até o próximo pit stop}.
         \end{itemize}
       \end{block}
     \end{column}
   \end{columns}
 \end{frame}
 
-% Slide 6: Taxa de Parada e Voltas até o Pit Stop
-\begin{frame}{Taxa de Parada $h(a)$ e Vida Média do Stint}
+% ==============================================================================
+% SLIDE 8: GRÁFICOS — TAXA DE PARADA E VOLTAS RESTANTES
+% ==============================================================================
+\begin{frame}{Taxa de Parada $h(a)$ e Voltas Restantes até o Pit Stop}
   \centering
-  \includegraphics[width=\textwidth,height=0.56\textheight,keepaspectratio]{../graficos/hazard_e_voltas_ate_pit.png}
-  \vspace{0.2em}
-  \small
-  \begin{tabular}{lccccc}
-    \toprule
-    \textbf{Circuito} & $A_{\max}$ & $\pi_1$ & $\mathbb{E}[\text{stint}] = 1/\pi_1$ & \textbf{Restante ($a=10$)} & \textbf{Restante ($a=20$)} \\
-    \midrule
-    Sakhir & 23 & 0,0544 & 18,38 voltas & 10,33 voltas & 6,60 voltas \\
-    Monza  & 33 & 0,0380 & 26,32 voltas & 18,48 voltas & 11,61 voltas \\
-    \bottomrule
-  \end{tabular}
-\end{frame}
-
-% Slide 7: Evolução ao Longo da Corrida
-\begin{frame}{Evolução $v_0 P^n$ vs.\ Dados Reais}
-  \centering
-  \includegraphics[width=\textwidth,height=0.61\textheight,keepaspectratio]{../graficos/evolucao_estados.png}
-  \vspace{0.2em}
+  \includegraphics[width=\textwidth,height=0.64\textheight,keepaspectratio]{../graficos/hazard_e_voltas_ate_pit.png}
+  \vspace{0.3em}
   \begin{itemize}
-    \item A cadeia por idade reproduz o platô inicial de 8 voltas em \texttt{Novo} e as \textbf{ondas amortecidas} das janelas de pit stop.
-    \item \textbf{Fim de corrida:} nas últimas voltas reais os pilotos não param (curva verde zera), evidenciando não-homogeneidade de horizonte finito.
+    \item \textbf{Esquerda:} em Sakhir (azul), o desgaste acelera e a probabilidade de parar $h(a)$ dispara muito antes do que em Monza (vermelho).
+    \item \textbf{Direita:} partindo de um pneu novo ($a=1$), a matriz $N=(I-Q)^{-1}$ prevê uma vida média de \textbf{18,4 voltas} em Sakhir contra \textbf{26,3 voltas} em Monza.
   \end{itemize}
 \end{frame}
 
-% Slide 8: Análise Espectral (Upgrade 2)
-\begin{frame}{Análise Espectral: Por que Existem Ondas de Pit Stop?}
-  \begin{columns}[T]
-    \begin{column}{0.56\textwidth}
-      \centering
-      \includegraphics[width=\textwidth,height=0.50\textheight,keepaspectratio]{../graficos/espectro_autovalores.png}
-    \end{column}
-    \begin{column}{0.42\textwidth}
-      \begin{block}{Cadeias Não-Reversíveis e $\lambda_2 \in \mathbb{C}$}
-        Cadeias reversíveis possuem espectro 100\% real (decaimento monótono). Como a idade flui $a \to a+1$ e reinicia em $1$, $P$ é \textbf{não-reversível} e gera autovalores complexos $\lambda_2 = r e^{\pm i\theta}$:
-        \begin{itemize}
-          \item \textbf{Gap espectral:} $\gamma = 1 - |\lambda_2|$ define $t_{\text{relax}} = 1/\gamma$ (amortecimento).
-          \item \textbf{Frequência:} $T = 2\pi/|\theta|$ reproduz o ciclo de pit stops $\mathbb{E}[\text{stint}]$.
-          \item \textbf{4 estados:} espectro colapsa perto do eixo real ($\text{Im} \approx 0$), matando as ondas.
-        \end{itemize}
-      \end{block}
-    \end{column}
-  \end{columns}
-  \vspace{0.15em}
+% ==============================================================================
+% SLIDE 9: TABELA RESUMO — SAKHIR VS. MONZA
+% ==============================================================================
+\begin{frame}{Resumo Quantitativo: Sakhir vs.\ Monza}
+  \begin{center}
+    \begin{tabular}{lccccc}
+      \toprule
+      \textbf{Circuito} & \textbf{Idade Máx. ($A_{\max}$)} & $\pi_1$ & \textbf{$\mathbb{E}[\text{stint}]$} & \textbf{Restante ($a=10$)} & \textbf{Restante ($a=20$)} \\
+      \midrule
+      \textbf{Sakhir} & 23 voltas & $0{,}0544$ & \textbf{18,38 voltas} & 10,33 voltas & 6,60 voltas \\
+      \textbf{Monza}  & 33 voltas & $0{,}0380$ & \textbf{26,32 voltas} & 18,48 voltas & 11,61 voltas \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{0.8em}
+  \begin{block}{Interpretação Prática}
+    \begin{itemize}
+      \setlength{\itemsep}{0.4em}
+      \item Com \textbf{57 voltas} em Sakhir e duração média de \textbf{18,4 voltas} por jogo de pneus, a corrida pede naturalmente \textbf{2 paradas}.
+      \item Com \textbf{53 voltas} em Monza e duração média de \textbf{26,3 voltas}, a corrida converge naturalmente para \textbf{1 parada}.
+      \item Mesmo com um pneu já rodado ($a=20$), ainda restam em média \textbf{11,6 voltas} em Monza, quase o dobro das \textbf{6,6 voltas} em Sakhir.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 10: EVOLUÇÃO AO LONGO DA CORRIDA
+% ==============================================================================
+\begin{frame}{Evolução da Corrida: Modelo ($v_0 P^n$) vs.\ Dados Reais}
   \centering
-  \scriptsize
-  \begin{tabular}{lccccc}
-    \toprule
-    \textbf{Cadeia} & $\lambda_2$ & \textbf{Gap} $\gamma = 1-|\lambda_2|$ & $t_{\text{relax}} = 1/\gamma$ & \textbf{Período} $2\pi/|\theta|$ & $\mathbb{E}[\text{stint}] = 1/\pi_1$ \\
-    \midrule
-    Sakhir ($23\times 23$) & $0{,}8454 \pm 0{,}2904i$ & $0{,}1061$ & $9{,}42$ v & $\mathbf{18{,}99}$ \textbf{v} & $\mathbf{18{,}38}$ \textbf{v} \\
-    Monza ($33\times 33$)  & $0{,}8657 \pm 0{,}2397i$ & $0{,}1017$ & $9{,}83$ v & $\mathbf{23{,}26}$ \textbf{v} & $\mathbf{26{,}32}$ \textbf{v} \\
-    Sakhir 4-estados       & $+0{,}8672 + 0{,}0000i$  & $0{,}1328$ & $7{,}53$ v & $68{,}87$ v (espúrio) & --- \\
-    \bottomrule
-  \end{tabular}
+  \includegraphics[width=\textwidth,height=0.63\textheight,keepaspectratio]{../graficos/evolucao_estados.png}
+  \vspace{0.3em}
+  \begin{itemize}
+    \item \textbf{O que o modelo acerta:} reproduz o platô inicial de 8 voltas em \texttt{Novo} e as \textbf{ondas amortecidas} das janelas de pit stop (curvas sólidas acompanhando as tracejadas).
+    \item \textbf{O limite do modelo homogêneo:} nas últimas voltas reais os pilotos param de entrar nos boxes (curva verde cai a zero), mostrando que a decisão depende de \textbf{quantas voltas faltam para o fim}.
+  \end{itemize}
 \end{frame}
 
-% Slide 9: Cadeia de Safety Car nas 173 Corridas (Upgrade 3)
-\begin{frame}{Cadeia de Safety Car / VSC nas 173 Corridas (\texttt{2018--2025})}
-  \begin{columns}[T]
-    \begin{column}{0.46\textwidth}
-      \begin{block}{Matriz Global $P_{\text{SC}}$ (10.148 transições)}
-        Excluindo quebras por Bandeira Vermelha (\texttt{'5'}), definimos $SC_t \in \{0:\text{Verde},\, 1:\text{SC/VSC}\}$:
-        \[
-          \hat{P}_{\text{SC}} =
-          \begin{pmatrix}
-            0{,}9831 & 0{,}0169 \\
-            0{,}2571 & 0{,}7429
-          \end{pmatrix}
-        \]
-        \begin{itemize}
-          \item Fração estacionária: $\pi_{\text{SC}} = 6{,}17\%$.
-          \item Sanidade local: Sakhir $P(1|0)=0{,}0168$; Monza $P(1|0)=0{,}0207$.
-          \item Desconto de pit: $\approx 24\text{--}26\text{ s}$ (Verde) cai para $\approx \mathbf{13\text{ s}}$ sob SC/VSC.
-        \end{itemize}
-      \end{block}
-    \end{column}
-    \begin{column}{0.51\textwidth}
-      \begin{block}{Testes de Validação Estatística}
-        \scriptsize
-        \begin{tabular}{lcc}
-          \toprule
-          \textbf{Teste Formal} & \textbf{Estatística} & \textbf{$p$-valor} \\
-          \midrule
-          Anderson--Goodman (Ordem 0 vs.\ 1) & $G^2 = 2580{,}38$ ($\text{df}=1$) & $< 10^{-300}$ \\
-          Anderson--Goodman (Ordem 1 vs.\ 2) & $G^2 = 35{,}43$ ($\text{df}=2$) & $2{,}0\times 10^{-8}$ \\
-          Homogeneidade (Voltas 1--3 vs.\ $>3$) & $G^2 = 32{,}44$ ($\text{df}=2$) & $9{,}1\times 10^{-8}$ \\
-          Duração vs.\ Geométrica (202 spells) & $\chi^2 = 44{,}73$ ($\text{df}=5$) & $1{,}6\times 10^{-8}$ \\
-          \bottomrule
-        \end{tabular}
-      \end{block}
-      \vspace{0.2em}
-      \footnotesize
-      \begin{itemize}
-        \item \textbf{Caos na largada:} $P(\text{SC}\mid\text{Verde}) = \mathbf{4{,}80\%}$ nas voltas 1--3 vs.\ $\mathbf{1{,}57\%}$ nas voltas $>3$ ($3{,}1\times$ maior!).
-        \item \textbf{Subdispersão da duração:} média $3{,}59\text{ v}$, variância $3{,}91$ vs.\ $9{,}29$ na Geométrica ($D=0{,}42$; pico em 2--4 voltas).
-      \end{itemize}
-    \end{column}
-  \end{columns}
-\end{frame}
-
-% Slide 10: MDP Minimalista via Equação de Bellman (Upgrade 4 - Formulação)
-\begin{frame}{MDP de Horizonte Finito via Equação de Bellman}
-  Substituímos heurísticas manuais por programação dinâmica retroativa (\texttt{src/solve\_simple\_mdp.py}):
-  \vspace{0.2em}
+% ==============================================================================
+% SLIDE 11: INTUIÇÃO ESPECTRAL — POR QUE EXISTEM ONDAS?
+% ==============================================================================
+\begin{frame}{Análise Espectral: Por que Existem ``Ondas'' de Pit Stop?}
+  Os gráficos anteriores mostraram oscilações claras nas proporções de pneus. A álgebra linear da matriz de transição $P$ explica exatamente o porquê:
+  \vspace{0.4em}
   \begin{columns}[T]
     \begin{column}{0.48\textwidth}
-      \begin{block}{Estado e Ações ($t \in \{1,\dots,L\}$)}
+      \begin{block}{Cadeias Reversíveis vs.\ Não-Reversíveis}
         \begin{itemize}
-          \item \textbf{Estado:} $s_t = (t,\, a_t,\, sc_t,\, u_t)$
-          \begin{itemize}
-            \item $a_t \in \{1,\dots,L\}$: idade do pneu;
-            \item $sc_t \in \{0,1\}$: Verde vs.\ SC/VSC;
-            \item $u_t \in \{0,1\}$: cumpriu parada obrigatória.
-          \end{itemize}
-          \item \textbf{Ações:} $A_t \in \{\text{Stay},\, \text{Pit}\}$.
-          \item \textbf{Regra FIA:} condição terminal $V_{L+1}(a, sc, 0) = M$ ($M=10^4\text{ s}$).
+          \setlength{\itemsep}{0.3em}
+          \item Em cadeias \textbf{reversíveis} (que podem ir e voltar entre estados), todos os autovalores são \textbf{números reais}: a distribuição converge em linha reta, sem ondas.
+          \item Na F1, a idade do pneu tem \textbf{mão única} ($1 \to 2 \to 3 \dots \to 1$). Essa assimetria torna a cadeia \textbf{não-reversível} e gera autovalores \textbf{complexos} ($\lambda_2 = r e^{\pm i\theta}$).
         \end{itemize}
       \end{block}
     \end{column}
-    \begin{column}{0.49\textwidth}
-      \begin{block}{Equação de Bellman ($t = L, L-1, \dots, 1$)}
-        Com custo de volta $c_{\text{deg}}(a_t, sc_t) = \beta(a_t - 1)\mathbf{1}_{\{sc_t=0\}}$ e perda de pit $L_{\text{pit}}(sc_t)$:
-        \begin{align*}
-          Q(s_t, \text{Stay}) &= c_{\text{deg}} + \sum_{sc'} P_{\text{SC}}(sc_t, sc')\, V_{t+1}(a_t+1, sc', u_t), \\
-          Q(s_t, \text{Pit})  &= c_{\text{deg}} + L_{\text{pit}}(sc_t) + \sum_{sc'} P_{\text{SC}}(sc_t, sc')\, V_{t+1}(1, sc', 1), \\
-          V_t(s_t) &= \min\big\{Q(s_t, \text{Stay}),\; Q(s_t, \text{Pit})\big\}.
-        \end{align*}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{O que Mede o 2º Maior Autovalor ($\lambda_2$)?}
+        Escrevendo $\lambda_2 = |\lambda_2|\, e^{\pm i\theta}$:
+        \begin{itemize}
+          \setlength{\itemsep}{0.3em}
+          \item \textbf{Módulo ($|\lambda_2|$):} define o \textbf{gap espectral} $\gamma = 1 - |\lambda_2|$ e o tempo de amortecimento das ondas ($t_{\text{relax}} = 1/\gamma$).
+          \item \textbf{Ângulo ($\theta$):} define o \textbf{período da onda} ($T = 2\pi/|\theta|$), ou seja, a cada quantas voltas o pelotão volta a parar em massa.
+        \end{itemize}
       \end{block}
     \end{column}
   \end{columns}
 \end{frame}
 
-% Slide 11: Política Ótima do MDP e Monte Carlo (Upgrade 4 - Resultados)
-\begin{frame}{Política Ótima do MDP e Validação Monte Carlo}
+% ==============================================================================
+% SLIDE 12: GRÁFICO ESPECTRAL — CÍRCULO UNITÁRIO
+% ==============================================================================
+\begin{frame}{Autovalores no Círculo Unitário: Idade Exata vs.\ 4 Estados}
   \centering
-  \includegraphics[width=\textwidth,height=0.57\textheight,keepaspectratio]{../graficos/politica_otima_mdp.png}
-  \vspace{0.15em}
-  \scriptsize
+  \includegraphics[width=\textwidth,height=0.64\textheight,keepaspectratio]{../graficos/espectro_autovalores.png}
+  \vspace{0.3em}
   \begin{itemize}
-    \item \textbf{Janela oportunística de SC:} sob SC, antecipa a parada já na volta \textbf{11} (Sakhir) e \textbf{13} (Monza); em Verde, adia para \textbf{[20, 39]} e \textbf{[29]} pelo valor de opção do SC — e fecha os boxes em $t \ge 53$ (Sakhir, $u=1$).
-    \item \textbf{Monte Carlo (10.000 sims):} bate MDP Determinístico ($+0{,}98\text{ s}$ em Sakhir / $+1{,}51\text{ s}$ em Monza; $\mathbf{+1{,}65\text{ s}}$ e $\mathbf{+2{,}69\text{ s}}$ quando há SC) e supera a política real empírica $h(a)$ em $\mathbf{+13{,}2\text{ s}}$ nos dois circuitos.
+    \item \textbf{Cadeia por idade (círculos azuis e vermelhos):} autovalores distribuem-se fora do eixo horizontal ($\text{Im}(\lambda) \neq 0$), produzindo o ciclo periódico de paradas.
+    \item \textbf{Modelo de 4 estados (quadrados verdes à direita):} os autovalores colam no eixo real ($\text{Im} \approx 0$), destruindo matematicamente as ondas de pit stop.
   \end{itemize}
 \end{frame}
 
-% Slide 12: Conclusão e Ponte para o Modelo Completo
-\begin{frame}{Conclusão e Extensão Multi-Composto}
-  \begin{block}{Principais Conclusões do Trabalho}
+% ==============================================================================
+% SLIDE 13: TABELA ESPECTRAL — COMPARATIVO DE PERÍODOS
+% ==============================================================================
+\begin{frame}{Resultados Espectrais: O Período da Onda Bate com o Stint}
+  \begin{center}
+    \small
+    \begin{tabular}{lccccc}
+      \toprule
+      \textbf{Cadeia} & $\lambda_2$ & \textbf{Gap} $\gamma$ & $t_{\text{relax}} = 1/\gamma$ & \textbf{Período} $2\pi/|\theta|$ & $\mathbb{E}[\text{stint}] = 1/\pi_1$ \\
+      \midrule
+      \textbf{Sakhir ($23\times 23$)} & $0{,}8454 \pm 0{,}2904i$ & $0{,}1061$ & $9{,}42$ v & \textbf{18,99 v} & \textbf{18,38 v} \\
+      \textbf{Monza ($33\times 33$)}  & $0{,}8657 \pm 0{,}2397i$ & $0{,}1017$ & $9{,}83$ v & \textbf{23,26 v} & \textbf{26,32 v} \\
+      \midrule
+      Sakhir 4-estados                & $+0{,}8672 + 0{,}0000i$  & $0{,}1328$ & $7{,}53$ v & 68,87 v (espúrio) & --- \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{0.7em}
+  \begin{block}{Leitura dos Resultados}
+    \begin{itemize}
+      \setlength{\itemsep}{0.4em}
+      \item Sem olhar diretamente para o tempo entre paradas, apenas o ângulo $\theta$ do autovalor dominante prevê um ciclo de \textbf{19,0 voltas} em Sakhir e \textbf{23,3 voltas} em Monza — quase idêntico à duração real dos stints.
+      \item O tempo de relaxação ($t_{\text{relax}} \approx 9{,}4\text{--}9{,}8$ voltas) explica por que as ondas vão se suavizando após a primeira rodada de pit stops.
+      \item Nos 4 estados agregados, o período espúrio (68,9 voltas) é maior do que a própria corrida.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 14: CADEIA DE SAFETY CAR (173 CORRIDAS)
+% ==============================================================================
+\begin{frame}{Modelando o Imprevisto: Cadeia de Safety Car (173 Corridas)}
+  Usando todas as \textbf{173 corridas} (\texttt{10.148} transições entre voltas consecutivas sem Bandeira Vermelha), definimos o estado da pista $SC_t \in \{0:\text{Verde},\; 1:\text{SC/VSC}\}$:
+  \vspace{0.4em}
+  \[
+    \hat{P}_{\text{SC}} =
+    \begin{pmatrix}
+      0{,}9831 & 0{,}0169 \\
+      0{,}2571 & 0{,}7429
+    \end{pmatrix}
+  \]
+  \vspace{0.3em}
+  \begin{block}{O que essa Matriz Diz na Prática?}
+    \begin{itemize}
+      \setlength{\itemsep}{0.4em}
+      \item \textbf{Em Bandeira Verde ($0$):} há \textbf{1,69\%} de chance de entrar um Safety Car na volta seguinte (em Sakhir $1{,}68\%$; em Monza $2{,}07\%$).
+      \item \textbf{Sob Safety Car ($1$):} há \textbf{74,29\%} de chance de ele continuar ativo na próxima volta (enquanto a pista é limpa).
+      \item \textbf{Fração estacionária:} no longo prazo, \textbf{6,17\%} das voltas de F1 ocorrem sob Safety Car ou VSC — momento em que parar nos boxes custa \textbf{$\approx 13\text{ s}$} em vez de \textbf{$24\text{--}26\text{ s}$}.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 15: TESTES ESTATÍSTICOS DO SAFETY CAR
+% ==============================================================================
+\begin{frame}{O Safety Car é Mesmo Markoviano? (Testes Estatísticos)}
+  \begin{center}
+    \small
+    \begin{tabular}{lccc}
+      \toprule
+      \textbf{Teste Formal} & \textbf{O que verifica?} & \textbf{Estatística} & \textbf{$p$-valor} \\
+      \midrule
+      Anderson--Goodman (0 vs.\ 1) & Independência vs.\ Markov ordem 1 & $G^2 = 2580{,}38$ ($\text{df}=1$) & $< 10^{-300}$ \\
+      Anderson--Goodman (1 vs.\ 2) & Memória de 1 volta vs.\ 2 voltas  & $G^2 = 35{,}43$ ($\text{df}=2$)   & $2{,}0\times 10^{-8}$ \\
+      Homogeneidade (v.\ 1--3 vs.\ $>3$) & Risco igual na largada e depois? & $G^2 = 32{,}44$ ($\text{df}=2$)   & $9{,}1\times 10^{-8}$ \\
+      Duração vs.\ Geométrica & Duração sem memória (202 casos) & $\chi^2 = 44{,}73$ ($\text{df}=5$) & $1{,}6\times 10^{-8}$ \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{0.6em}
+  \begin{block}{Diagnóstico Crítico dos Dados Reais}
+    \begin{itemize}
+      \setlength{\itemsep}{0.4em}
+      \item \textbf{Forte persistência:} a hipótese de voltas independentes é rejeitada de forma esmagadora ($G^2 = 2580{,}38$); o modelo de 1ª ordem captura o principal da dinâmica.
+      \item \textbf{Caos na largada:} o risco de Safety Car nas \textbf{3 primeiras voltas} é \textbf{4,80\%} contra \textbf{1,57\%} no resto da corrida (\textbf{3,1$\times$ maior}).
+      \item \textbf{Duração concentrada:} os episódios duram em média \textbf{3,59 voltas} com variância baixa ($3{,}91$ vs.\ $9{,}29$ na Geométrica; $D = 0{,}42$), concentrados entre 2 e 4 voltas.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 16: DA PREVISÃO À DECISÃO — O QUE É UM MDP?
+% ==============================================================================
+\begin{frame}{Da Previsão à Decisão Ótima: O que é um MDP?}
+  Até aqui, as Cadeias de Markov apenas \textbf{descreveram} o que os pilotos costumam fazer. Agora queremos \textbf{decidir} a melhor ação em cada volta usando um \textbf{Processo de Decisão de Markov (MDP)}.
+  \vspace{0.5em}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{O Estado do Carro na Volta $t$}
+        \[
+          s_t = (t,\; a_t,\; sc_t,\; u_t)
+        \]
+        \begin{itemize}
+          \item $t \in \{1,\dots,L\}$: volta atual da corrida.
+          \item $a_t \in \{1,\dots,L\}$: idade atual do pneu.
+          \item $sc_t \in \{0,1\}$: Bandeira Verde ou Safety Car.
+          \item $u_t \in \{0,1\}$: já cumpriu o pit obrigatório?
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Ações, Custos e Regra da FIA}
+        \begin{itemize}
+          \setlength{\itemsep}{0.35em}
+          \item \textbf{Ações possíveis:} ficar na pista (\texttt{Stay}) ou parar nos boxes (\texttt{Pit}).
+          \item \textbf{Custo de desgaste na volta:} $\beta(a_t - 1)$ em Bandeira Verde (zero sob SC, pois o pelotão anda devagar).
+          \item \textbf{Custo da parada ($L_{\text{pit}}$):} $\approx 24\text{--}26\text{ s}$ em Verde ou $13\text{ s}$ sob SC.
+          \item \textbf{Regra da FIA:} penalidade gigante $M = 10^4\text{ s}$ se terminar a corrida sem parar ($u_{L+1} = 0$).
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 17: EQUAÇÃO DE BELLMAN (LARGURA TOTAL, SEM CORTES)
+% ==============================================================================
+\begin{frame}{Resolvendo o Problema: Equação de Bellman}
+  O algoritmo resolve a corrida \textbf{de trás para frente} (da última volta $t=L$ até a largada $t=1$), calculando o menor tempo extra esperado $V_t(s_t)$ restante até a bandeirada:
+  \vspace{0.3em}
+  \begin{block}{Recursão de Programação Dinâmica ($t = L, L-1, \dots, 1$)}
+    Com custo de desgaste $c_{\text{deg}}(a_t, sc_t) = \beta(a_t - 1)\mathbf{1}_{\{sc_t = 0\}}$ e condição terminal $V_{L+1}(a, sc, 0) = M$:
+    \begin{align*}
+      Q(s_t, \text{Stay}) &= c_{\text{deg}}(a_t, sc_t) + \sum_{sc' \in \{0,1\}} P_{\text{SC}}(sc_t, sc')\, V_{t+1}(a_t + 1,\; sc',\; u_t) \\[0.4em]
+      Q(s_t, \text{Pit})  &= c_{\text{deg}}(a_t, sc_t) + L_{\text{pit}}(sc_t) + \sum_{sc' \in \{0,1\}} P_{\text{SC}}(sc_t, sc')\, V_{t+1}(1,\; sc',\; 1) \\[0.4em]
+      V_t(s_t)            &= \min\big\{\, Q(s_t, \text{Stay}),\; Q(s_t, \text{Pit}) \,\big\}
+    \end{align*}
+  \end{block}
+  \vspace{0.3em}
+  \small
+  \textbf{Leitura simples:} em cada volta, o modelo compara \emph{(custo de hoje + futuro esperado se ficar com o pneu 1 volta mais velho)} contra \emph{(custo de hoje + perda do pit + futuro esperado com pneu novo na idade $1$)}.
+\end{frame}
+
+% ==============================================================================
+% SLIDE 18: POLÍTICA ÓTIMA DO MDP (GRÁFICOS)
+% ==============================================================================
+\begin{frame}{Política Ótima: O Mapa de Decisão Volta a Volta}
+  \centering
+  \includegraphics[width=\textwidth,height=0.63\textheight,keepaspectratio]{../graficos/politica_otima_mdp.png}
+  \vspace{0.25em}
+  \footnotesize
+  \begin{itemize}
+    \item \textbf{Cinza/Azul (\texttt{Stay}):} manter na pista. \textbf{Vermelho (\texttt{Pit Obrigatório}):} parar mesmo em Bandeira Verde.
+    \item \textbf{Laranja (\texttt{Janela de Safety Car}):} só para \textbf{se} houver SC — abrindo já na volta \textbf{11} (Sakhir) e \textbf{13} (Monza). Em Verde, o modelo adia as paradas para \textbf{[20, 39]} e \textbf{[29]} para manter vivo o ``valor de opção'' de aproveitar um SC, e fecha os boxes em $t \ge 53$ (Sakhir, $u=1$).
+  \end{itemize}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 19: VALIDAÇÃO MONTE CARLO (10.000 CORRIDAS)
+% ==============================================================================
+\begin{frame}{Validação por Simulação Monte Carlo (10.000 Corridas)}
+  Comparação do tempo extra médio esperado (desgaste + pit stops, em segundos) sob ocorrências aleatórias de Safety Car geradas por $\hat{P}_{\text{SC}}$:
+  \vspace{0.5em}
+  \begin{center}
+    \small
+    \begin{tabular}{lcccc}
+      \toprule
+      \textbf{Estratégia Avaliada} & \textbf{Sakhir (57v)} & \textbf{Ganho do MDP} & \textbf{Monza (53v)} & \textbf{Ganho do MDP} \\
+      \midrule
+      \textbf{MDP Estocástico (Bellman)} & \textbf{97,85 s} & --- & \textbf{45,77 s} & --- \\
+      MDP Determinístico ($P_{\text{SC}}=0$) & 98,83 s & $+1{,}65\text{ s}$ c/ SC & 47,28 s & $+2{,}69\text{ s}$ c/ SC \\
+      Heurística Fixa Subótima$^*$ & 102,26 s & $+4{,}41\text{ s}$ & 64,33 s & $+18{,}56\text{ s}$ \\
+      Política Real Empírica $h(a)$ & 111,03 s & $\mathbf{+13{,}18\text{ s}}$ & 59,05 s & $\mathbf{+13{,}28\text{ s}}$ \\
+      \bottomrule
+    \end{tabular}
+  \end{center}
+  \vspace{0.2em}
+  {\scriptsize $^*$Heurística Fixa: 1 parada fixa (volta 29) em Sakhir; 2 paradas fixas (voltas 18 e 36) em Monza.}
+  \vspace{0.4em}
+  \begin{block}{Por que o MDP Estocástico Vence?}
+    Ele não apenas acerta o número ótimo de paradas (2 em Sakhir, 1 em Monza), mas captura o \textbf{valor de opção do Safety Car}: economiza \textbf{+1,65 s a +2,69 s} nas corridas com incidente frente ao modelo determinístico e supera em \textbf{+13,2 s} a regra empírica média $h(a)$.
+  \end{block}
+\end{frame}
+
+% ==============================================================================
+% SLIDE 20: CONCLUSÕES E EXTENSÕES FUTURAS
+% ==============================================================================
+\begin{frame}{Conclusões e Extensões}
+  \begin{block}{O que Provamos ao Longo do Trabalho}
     \begin{enumerate}
-      \item \textbf{Representação de estado:} Kemeny--Snell e testes $\chi^2$ provam formalmente por que a cadeia agregada de 4 estados falha; indexar pela idade $a_t$ recupera as janelas reais.
-      \item \textbf{Assinatura espectral:} a não-reversibilidade gera $\lambda_2 \in \mathbb{C}$ cujo período $2\pi/|\theta|$ explica as ondas amortecidas observadas na pista.
-      \item \textbf{Safety Car e MDP de Bellman:} calibrada nas \textbf{173 corridas}, a programação dinâmica estocástica formaliza a \textbf{janela oportunística de SC} e a \textbf{zona sem parada no fim da corrida}.
+      \setlength{\itemsep}{0.4em}
+      \item \textbf{Estado certo importa:} o Teorema de Kemeny--Snell e os testes $\chi^2$ provam que agrupar o pneu em 4 categorias quebra a propriedade de Markov; usar a idade exata $a_t$ recupera a física real dos stints.
+      \item \textbf{Matemática das ondas:} a não-reversibilidade da idade do pneu gera autovalores complexos ($\lambda_2 \in \mathbb{C}$) cujo período $2\pi/|\theta|$ reproduz as janelas de pit stop.
+      \item \textbf{Incerteza calibrada em 173 corridas:} o Safety Car tem forte persistência, risco $3{,}1\times$ maior na largada e duração concentrada em 2--4 voltas.
+      \item \textbf{Decisão ótima via Bellman:} o MDP formaliza a janela oportunística de Safety Car e a zona sem parada no fim da corrida, superando estratégias fixas e determinísticas.
     \end{enumerate}
   \end{block}
-  \vspace{0.2em}
-  \begin{exampleblock}{Ponte com a Extensão Multi-Composto (\texttt{src/mdp\_pitstop.py})}
-    O módulo complementar estende o MDP para \textbf{3 regimes (Verde/VSC/SC)} e \textbf{3 compostos (S/M/H)} com backtest out-of-sample (\texttt{2018--2023} $\to$ \texttt{2024--2025}, 38 corridas secas) — replicando paradas oportunísticas vencedoras como \textbf{Miami 2024} ($+4{,}88\text{ s}$ vs.\ determinístico).
+  \vspace{0.3em}
+  \begin{exampleblock}{Extensão em Desenvolvimento (\texttt{src/mdp\_pitstop.py})}
+    Ampliação do MDP para \textbf{3 regimes de pista (Verde / VSC / SC)}, \textbf{3 compostos de pneu (Soft / Medium / Hard)} e desgaste não-linear (\emph{cliff}), validado fora da amostra nas temporadas \texttt{2024--2025}.
   \end{exampleblock}
 \end{frame}
 
