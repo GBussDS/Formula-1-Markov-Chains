@@ -1,0 +1,170 @@
+\documentclass[aspectratio=169,10pt]{beamer}
+
+\usetheme{Madrid}
+\definecolor{fgvblue}{RGB}{0,51,102}
+\usecolortheme[named=fgvblue]{structure}
+\setbeamertemplate{navigation symbols}{}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+
+\title[Cadeias de Markov no Pit Stop (F1)]{Estratégias de Pit Stop na Fórmula 1}
+\subtitle{Modelagem Prática com Cadeias de Markov de Renovação}
+% Substitua pelos nomes dos integrantes do grupo
+\author[Grupo FGV]{Grupo de Processos Estocásticos}
+\institute[FGV]{Fundação Getulio Vargas — 8º Período}
+\date{Dezembro de 2026}
+
+\begin{document}
+
+% Slide 1: Capa
+\begin{frame}
+  \titlepage
+\end{frame}
+
+% Slide 2: Problema e Motivação
+\begin{frame}{Problema e Motivação}
+  \begin{block}{O dilema estratégico de toda corrida seca}
+    Parar nos boxes custa cerca de \textbf{24--26 segundos} em bandeira verde, mas ficar na pista acumula \textbf{degradação contínua} dos pneus volta após volta.
+  \end{block}
+  \vspace{0.3em}
+  \begin{itemize}
+    \item \textbf{Incerteza:} desgaste do pneu, janela dos adversários e escolha entre 1 ou 2+ paradas.
+    \item \textbf{Dependência do circuito:} pistas abrasivas punem stints longos; pistas rápidas favorecem parar o mínimo obrigatório (1 parada pela regra dos 2 compostos da FIA).
+    \item \textbf{Objetivo:} demonstrar de forma prática e transparente como \textbf{Cadeias de Markov} modelam esse problema usando dados reais da F1.
+  \end{itemize}
+\end{frame}
+
+% Slide 3: Base de Dados
+\begin{frame}{Base de Dados e Preparação (\texttt{2018--2025})}
+  \begin{itemize}
+    \item \textbf{Pipeline local} (\texttt{src/ingest\_and\_clean.py}): 173 corridas históricas extraídas do arquivo público TracingInsights/FastF1, sem dependência de API ao vivo.
+    \item \textbf{Recorte limpo:} apenas corridas secas e voltas sem bandeira vermelha em dois circuitos contrastantes:
+    \begin{itemize}
+      \item \textbf{Sakhir (Bahrein):} 8 corridas secas, 8.523 voltas-piloto (57 voltas).
+      \item \textbf{Monza (Itália):} 7 corridas secas, 6.703 voltas-piloto (53 voltas).
+    \end{itemize}
+    \item \textbf{Limpeza chave:} idade contada por \texttt{StintLap} e parada identificada por troca real de conjunto (\texttt{NextStint > Stint}), eliminando atrasos de reset em 2018 e punições sem troca de pneus.
+  \end{itemize}
+\end{frame}
+
+% Slide 4: Lição de Modelagem
+\begin{frame}{Lição de Modelagem: 4 Estados vs.\ Idade do Pneu}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{alertblock}{Tentativa inicial: 4 estados agregados}
+        Agrupar idades 1--8 em um único estado \texttt{Novo} gera permanência \textbf{Geométrica} (sem memória):
+        \begin{itemize}
+          \item Na volta 5, previa só $\sim 47\%$ em \texttt{Novo} (nos dados reais são $\sim 98\%$).
+          \item Apagava as ondas reais das janelas de pit stop.
+          \item Degradação fixa em \texttt{Desgastado} distorcia estratégias longas.
+        \end{itemize}
+      \end{alertblock}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{exampleblock}{Solução: Cadeia de Renovação por Idade}
+        O estado passa a ser a idade exata $X_t = a_t \in \{1,\dots,A_{\max}\}$:
+        \begin{itemize}
+          \item Cada volta sem parar envelhece o pneu em exatamente $+1$ volta.
+          \item Captura naturalmente as janelas de troca de pneus ao longo da corrida.
+          \item Permite usar degradação contínua intra-stint ($+\beta$ s/volta).
+        \end{itemize}
+      \end{exampleblock}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% Slide 5: Formulação Matemática
+\begin{frame}{Cadeia de Markov de Renovação por Idade}
+  Seja $X_t = a_t \in \{1, 2, \dots, A_{\max}\}$ a idade do pneu na volta $t$, com taxa empírica de parada $h(a)$:
+  \vspace{0.2em}
+  \[
+    P_{a,\,1} = h(a) \quad (\text{pit stop e pneu novo}), \qquad
+    P_{a,\,\min(a+1,\,A_{\max})} = 1 - h(a) \quad (\text{permanece na pista}).
+  \]
+  \vspace{0.1em}
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Distribuição Estacionária ($\pi P = \pi$)}
+        \begin{itemize}
+          \item $\pi_1$ é a fração estacionária de voltas com troca para pneu novo.
+          \item Pela teoria de renovação:
+          \[
+            \mathbb{E}[\text{stint}] = \frac{1}{\pi_1}.
+          \]
+        \end{itemize}
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Cadeia Absorvente ($N = (I - Q)^{-1}$)}
+        \begin{itemize}
+          \item Retirando os retornos $P_{a,1}$, $Q$ contém apenas $1 - h(a)$.
+          \item Soma da linha $a$ de $N$ dá as \textbf{voltas esperadas até o próximo pit stop}.
+        \end{itemize}
+      \end{block}
+    \end{column}
+  \end{columns}
+\end{frame}
+
+% Slide 6: Taxa de Parada e Voltas até o Pit Stop
+\begin{frame}{Taxa de Parada $h(a)$ e Vida Média do Stint}
+  \centering
+  \includegraphics[width=\textwidth,height=0.56\textheight,keepaspectratio]{../graficos/hazard_e_voltas_ate_pit.png}
+  \vspace{0.2em}
+  \small
+  \begin{tabular}{lccccc}
+    \toprule
+    \textbf{Circuito} & $A_{\max}$ & $\pi_1$ & $\mathbb{E}[\text{stint}] = 1/\pi_1$ & \textbf{Restante ($a=10$)} & \textbf{Restante ($a=20$)} \\
+    \midrule
+    Sakhir & 23 & 0,0544 & 18,38 voltas & 10,33 voltas & 6,60 voltas \\
+    Monza  & 33 & 0,0380 & 26,32 voltas & 18,48 voltas & 11,61 voltas \\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+% Slide 7: Evolução ao Longo da Corrida
+\begin{frame}{Evolução $v_0 P^n$ vs.\ Dados Reais}
+  \centering
+  \includegraphics[width=\textwidth,height=0.62\textheight,keepaspectratio]{../graficos/evolucao_estados.png}
+  \vspace{0.2em}
+  \begin{itemize}
+    \item A cadeia por idade reproduz o platô inicial de 8 voltas em \texttt{Novo} e as ondas de entrada nos boxes.
+    \item \textbf{Observação prática:} nas últimas voltas da corrida real os pilotos não param (curva verde cai a zero), explicando o desvio final em relação à cadeia homogênea.
+  \end{itemize}
+\end{frame}
+
+% Slide 8: Estratégias e Monte Carlo
+\begin{frame}{Comparação de Estratégias e Validação Monte Carlo}
+  \centering
+  \includegraphics[width=\textwidth,height=0.58\textheight,keepaspectratio]{../graficos/comparacao_estrategias.png}
+  \vspace{0.1em}
+  \small
+  \begin{itemize}
+    \item \textbf{Sakhir ($+0{,}107$ s/volta; pit $=24{,}4$ s):} política \textbf{Real} ($\approx 2{,}4$ pits) supera Agressiva ($+5{,}5$ s), Conservadora ($+2{,}8$ s) e Sem Parar ($+54{,}0$ s).
+    \item \textbf{Monza ($+0{,}036$ s/volta; pit $=25{,}5$ s):} baixo desgaste torna \textbf{1 parada} (mínimo obrigatório pela FIA) a escolha dominante; Monte Carlo replica as médias reais ($2{,}46$ vs.\ $2{,}24$ em Sakhir; $1{,}46$ vs.\ $1{,}32$ em Monza).
+  \end{itemize}
+\end{frame}
+
+% Slide 9: Limitações e Extensões
+\begin{frame}{Limitações e Próximos Passos}
+  \begin{itemize}
+    \item \textbf{Compostos específicos:} modelar $h(a, C)$ separado por \texttt{SOFT}, \texttt{MEDIUM} e \texttt{HARD}, impondo a restrição obrigatória de usar ao menos 2 compostos.
+    \item \textbf{Safety Car / VSC:} integrar a cadeia de bandeiras já estimada em \texttt{src/estimate\_mdp\_params.py} (onde a perda líquida do pit cai de $\sim 25$ s para $\sim 10$--$14$ s).
+    \item \textbf{Não-homogeneidade no fim da corrida:} incorporar explicitamente o horizonte finito ($t$ próximo de $L$) na decisão ótima (MDP / Programação Dinâmica).
+  \end{itemize}
+\end{frame}
+
+% Slide 10: Conclusão
+\begin{frame}{Conclusão}
+  \begin{block}{Síntese dos Resultados}
+    \begin{itemize}
+      \item A escolha da representação de estado é decisiva: indexar pela \textbf{idade do pneu} elimina o colapso geométrico e recupera o comportamento real volta a volta.
+      \item Com uma única matriz $P$ por pista, aplicamos diretamente \textbf{distribuição estacionária}, \textbf{cadeia absorvente}, \textbf{evolução $v_0 P^n$} e \textbf{simulação de Monte Carlo}.
+      \item Os dados confirmam o contraste físico entre pistas: \textbf{Sakhir} exige $\sim 2$ paradas pela alta degradação, enquanto \textbf{Monza} converge para o piso regulamentar de \textbf{1 parada}.
+    \end{itemize}
+  \end{block}
+\end{frame}
+
+\end{document}

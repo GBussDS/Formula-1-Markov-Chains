@@ -50,7 +50,9 @@ py -m pip install --user -r requirements.txt
 py markov_pitstop.py
 ```
 
-O script compara duas pistas contrastantes (**Sakhir/Bahrein** vs. **Monza/Itália**, corridas secas de 2018–2025), exibindo no terminal a matriz de transição $P$, a distribuição estacionária $\pi$, o tempo esperado até o próximo pit stop ($N = (I - Q)^{-1}$), a comparação de estratégias (Real, Agressiva e Conservadora) e a simulação de Monte Carlo, além de salvar os 3 gráficos comparativos na pasta `graficos/`.
+O script modela uma **Cadeia de Markov de Renovação por idade do pneu (`StintLap`)** comparando duas pistas contrastantes (**Sakhir/Bahrein** vs. **Monza/Itália**, corridas secas de 2018–2025). Ele exibe no terminal a taxa de parada $h(a)$, a distribuição estacionária $\pi$, as voltas esperadas até o próximo pit stop ($N = (I - Q)^{-1}$), a comparação de estratégias (com degradação intra-stint contínua) e a simulação de Monte Carlo, além de salvar 3 gráficos em `graficos/` (`hazard_e_voltas_ate_pit.png`, `evolucao_estados.png` e `comparacao_estrategias.png`).
+
+A apresentação em Beamer/LaTeX do projeto está em `apresentacao/apresentacao.tex` (e compilada em `apresentacao/apresentacao.pdf`).
 
 ### Estimação dos parâmetros do MDP
 
