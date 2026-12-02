@@ -61,3 +61,15 @@ py src/estimate_mdp_params.py
 ```
 
 Lê `data/driver_laps_2018_2025.parquet`, `data/race_level_laps_2018_2025.csv` e `data/races_metadata.csv` (não precisa de `fastf1` nem de internet) e imprime: (1) a cadeia de Markov de Safety Car/VSC com testes de ordem e homogeneidade, (2) a perda de tempo no pit stop em bandeira verde vs. SC/VSC, (3) a degradação do pneu por composto (com efeitos fixos por stint) e (4) um relatório de anomalias dos dados.
+
+### Solver do MDP e Validação Out-of-Sample (2018–2023 → 2024–2025)
+
+```bash
+py src/mdp_pitstop.py
+```
+
+Estima todos os parâmetros estritamente no conjunto de treino (**2018–2023**): cadeia de Markov de 3 estados (`Verde`, `VSC`, `SC Físico`), perda líquida no pit stop por regime/circuito e modelo de ritmo + degradação por composto via **Efeitos Fixos Bidirecionais** (`Corrida-Piloto` + `Corrida-Volta`). Resolve o **MDP de horizonte finito** por Indução Retroativa (incluindo a regra da FIA de uso de ≥ 2 compostos secos), avalia a política ótima *out-of-sample* nas **38 corridas secas de 2024–2025** contra baselines (Estratégia Real, Fixa 1 Parada, Fixa 2 Paradas e MDP Determinístico) e salva:
+- `data/mdp_backtest_2024_2025.csv`
+- `graficos/mdp_politica_otima.png`
+- `graficos/mdp_backtest_2024_2025.png`
+- `graficos/mdp_estudo_caso_e_mc.png`
